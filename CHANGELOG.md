@@ -2,6 +2,28 @@
 
 All notable changes to the **"Racing Planner"** project will be documented in this file.
 
+## 0.11.5
+
+- Updated with data of Season 1 2027
+
+## 0.11.4
+
+- Fix missing localization keys for de, fr, pl and ru
+- Small data update with lates iRacing changes to track names and series cars
+
+## 0.11.3
+
+- Forgot to update the season label at the top
+
+## 0.11.2
+
+- Updated with data of Season 4 2026
+
+## 0.11.1
+
+- Added content owned count to series page rows
+- Fix a crash when unfavorite a series from the season page with participation credit program enabled
+
 ## 0.11.0
 
 - Added "Hide past weeks" toggle to My Season and My Schedule

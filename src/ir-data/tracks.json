@@ -10,7 +10,7 @@
     "price": 0,
     "sku": 10030,
     "series": [
-      443
+      562
     ],
     "logo": "/img/logos/tracks/summitpointraceway-logo.png",
     "skuGroup": {
@@ -21,19 +21,20 @@
       "159": "School"
     },
     "skuSeries": [
-      443,
-      139,
-      571,
-      514,
-      519,
-      530,
-      210,
-      493,
+      562,
+      625,
       455,
       520,
-      34,
       498,
-      541
+      541,
+      592,
+      139,
+      571,
+      519,
+      530,
+      559,
+      557,
+      34
     ]
   },
   "9": {
@@ -47,18 +48,18 @@
     "price": 0,
     "sku": 10030,
     "series": [
-      139,
-      571,
-      514,
-      519,
-      530,
-      210,
-      493,
+      625,
       455,
       520,
-      34,
       498,
-      541
+      541,
+      592,
+      139,
+      571,
+      519,
+      530,
+      559,
+      557
     ],
     "logo": "/img/logos/tracks/summitpointraceway-logo.png",
     "group": 8
@@ -74,17 +75,10 @@
     "price": 12.95,
     "sku": 10029,
     "series": [
-      575,
-      574,
-      554,
       45,
       441,
-      190,
       102,
-      417,
-      223,
-      416,
-      53
+      417
     ],
     "logo": "/img/logos/tracks/staffordmotorspeedway-logo.png"
   },
@@ -100,8 +94,6 @@
     "sku": 10023,
     "series": [
       563,
-      575,
-      574,
       483,
       564,
       182,
@@ -109,8 +101,7 @@
       441,
       32,
       223,
-      416,
-      131
+      416
     ],
     "logo": "/img/logos/tracks/oxfordplainsspeedway-logo.png"
   },
@@ -125,16 +116,14 @@
     "price": 0,
     "sku": 10028,
     "series": [
-      443,
       563,
-      593,
-      575,
-      574,
       483,
       564,
       182,
       33,
       440,
+      45,
+      441,
       190,
       102,
       417,
@@ -157,16 +146,12 @@
     "sku": 10014,
     "series": [
       563,
-      575,
-      574,
       483,
       564,
       182,
-      45,
-      441,
-      102,
-      417,
-      32
+      554,
+      190,
+      131
     ],
     "logo": "/img/logos/tracks/concordspeedway-logo.png"
   },
@@ -182,18 +167,15 @@
     "price": 0,
     "sku": 10019,
     "series": [
-      443,
       563,
-      575,
-      574,
+      132,
       483,
       564,
       182,
-      45,
-      441,
-      190,
-      223,
-      416
+      33,
+      440,
+      554,
+      53
     ],
     "logo": "/img/logos/tracks/usainternationalspeedway-logo.png",
     "skuGroup": {
@@ -201,35 +183,34 @@
       "275": "Dirt"
     },
     "skuSeries": [
-      443,
       563,
-      575,
-      574,
+      132,
       483,
       564,
       182,
-      45,
-      441,
-      190,
-      223,
-      416,
-      500,
-      501,
-      167,
+      33,
+      440,
+      554,
+      53,
       567,
       446,
       315,
       292,
       291,
       466,
-      311,
-      327,
-      516,
       305,
       515,
+      306,
+      517,
+      576,
+      442,
       428,
       518,
-      462
+      307,
+      458,
+      462,
+      463,
+      464
     ]
   },
   "17": {
@@ -244,10 +225,6 @@
     "price": 0,
     "sku": 10020,
     "series": [
-      563,
-      593,
-      575,
-      574,
       483,
       564,
       182,
@@ -256,9 +233,7 @@
       45,
       441,
       190,
-      32,
-      223,
-      416
+      32
     ],
     "logo": "/img/logos/tracks/laniernationalspeedway-logo.png",
     "skuGroup": {
@@ -266,10 +241,6 @@
       "288": "Dirt"
     },
     "skuSeries": [
-      563,
-      593,
-      575,
-      574,
       483,
       564,
       182,
@@ -279,10 +250,6 @@
       441,
       190,
       32,
-      223,
-      416,
-      500,
-      501,
       567,
       446,
       550,
@@ -312,99 +279,6 @@
       462
     ]
   },
-  "18": {
-    "id": 18,
-    "name": "Road America",
-    "config": "Full Course",
-    "categories": [
-      "road"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10025,
-    "series": [
-      374,
-      616,
-      496,
-      495,
-      514,
-      562,
-      112,
-      584,
-      530,
-      505,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
-      74,
-      432,
-      595,
-      591,
-      457,
-      419,
-      447,
-      539,
-      443,
-      541,
-      431,
-      456,
-      551,
-      552,
-      592,
-      65,
-      165,
-      133,
-      536,
-      537
-    ],
-    "logo": "/img/logos/tracks/roadamerica-logo.png",
-    "skuGroup": {
-      "18": "Full Course",
-      "50": "Bend"
-    },
-    "skuSeries": [
-      374,
-      616,
-      496,
-      495,
-      514,
-      562,
-      112,
-      584,
-      530,
-      505,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
-      74,
-      432,
-      595,
-      591,
-      457,
-      419,
-      447,
-      539,
-      443,
-      541,
-      431,
-      456,
-      551,
-      552,
-      592,
-      65,
-      165,
-      133,
-      536,
-      537,
-      34
-    ]
-  },
   "19": {
     "id": 19,
     "name": "Irwindale Speedway",
@@ -425,12 +299,11 @@
       "388": "Figure Eight Jump"
     },
     "skuSeries": [
-      575,
-      574,
-      554,
-      190,
-      102,
-      417
+      33,
+      440,
+      45,
+      441,
+      131
     ]
   },
   "20": {
@@ -445,12 +318,11 @@
     "price": 15.95,
     "sku": 10016,
     "series": [
-      47,
-      62,
-      229,
-      207,
       471,
-      164
+      624,
+      524,
+      638,
+      637
     ],
     "logo": "/img/logos/tracks/homestead-miamispeedway-logo.png",
     "skuGroup": {
@@ -460,15 +332,13 @@
       "362": "Open Wheel Oval"
     },
     "skuSeries": [
-      47,
-      62,
-      229,
-      207,
       471,
-      164,
-      210,
-      132,
-      53
+      624,
+      524,
+      638,
+      637,
+      285,
+      132
     ]
   },
   "21": {
@@ -495,7 +365,7 @@
     "price": 15.95,
     "sku": 10016,
     "series": [
-      210
+      285
     ],
     "logo": "/img/logos/tracks/homestead-miamispeedway-logo.png",
     "group": 20
@@ -511,12 +381,11 @@
     "price": 12.95,
     "sku": 10017,
     "series": [
-      575,
-      574,
-      554,
-      190,
-      102,
-      417
+      33,
+      440,
+      45,
+      441,
+      131
     ],
     "logo": "/img/logos/tracks/irwindalespeedway-logo.png",
     "group": 19
@@ -531,6 +400,9 @@
     "free": true,
     "price": 0,
     "sku": 10030,
+    "series": [
+      34
+    ],
     "logo": "/img/logos/tracks/summitpointraceway-logo.png",
     "group": 8
   },
@@ -559,30 +431,42 @@
     },
     "skuSeries": [
       259,
-      167,
+      624,
       524,
       413,
-      47,
-      62,
-      229,
-      207,
+      638,
+      637,
+      201,
       471,
       116,
+      167,
       538,
       164,
       103,
       58,
       191,
-      112,
-      584,
-      530,
       432,
-      331,
+      237,
+      228,
+      444,
+      595,
+      535,
       591,
       457,
+      419,
       447,
       539,
-      592
+      514,
+      530,
+      353,
+      63,
+      210,
+      430,
+      503,
+      491,
+      502,
+      525,
+      572
     ]
   },
   "27": {
@@ -597,9 +481,11 @@
     "sku": 10299,
     "series": [
       259,
-      167,
+      624,
       524,
-      413
+      413,
+      638,
+      637
     ],
     "logo": "/img/logos/tracks/daytonainternationalspeedway-logo.png",
     "group": 26
@@ -654,16 +540,15 @@
     "price": 15.95,
     "sku": 10022,
     "series": [
-      575,
-      574,
-      47,
-      62,
-      229,
-      207,
+      593,
       33,
       440,
-      45,
-      441
+      554,
+      102,
+      417,
+      413,
+      638,
+      637
     ],
     "logo": "/img/logos/tracks/martinsvillespeedway-logo.png"
   },
@@ -677,6 +562,9 @@
     "free": false,
     "price": 5.25,
     "sku": 10026,
+    "series": [
+      65
+    ],
     "logo": "/img/logos/tracks/silverstonecircuit-logo.png",
     "skuGroup": {
       "41": "Grand Prix",
@@ -686,10 +574,8 @@
       "45": "Southern"
     },
     "skuSeries": [
-      579,
-      505,
-      285,
-      65
+      65,
+      579
     ]
   },
   "42": {
@@ -703,10 +589,7 @@
     "price": 5.25,
     "sku": 10026,
     "series": [
-      579,
-      505,
-      285,
-      65
+      579
     ],
     "logo": "/img/logos/tracks/silverstonecircuit-logo.png",
     "group": 41
@@ -750,22 +633,6 @@
     "logo": "/img/logos/tracks/silverstonecircuit-logo.png",
     "group": 41
   },
-  "50": {
-    "id": 50,
-    "name": "Road America",
-    "config": "Bend",
-    "categories": [
-      "road"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10025,
-    "series": [
-      34
-    ],
-    "logo": "/img/logos/tracks/roadamerica-logo.png",
-    "group": 18
-  },
   "51": {
     "id": 51,
     "name": "EchoPark Speedway (Atlanta)",
@@ -778,6 +645,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10039,
+    "series": [
+      285
+    ],
     "logo": "/img/logos/tracks/atlantamotorspeedway-logo.png",
     "skuGroup": {
       "51": "Road - 2008",
@@ -788,22 +658,21 @@
       "447": "Oval"
     },
     "skuSeries": [
-      165,
-      47,
-      133,
-      167,
+      285,
+      429,
       164,
-      325,
-      460,
-      461,
-      132,
-      62,
-      229,
-      207,
-      116,
-      103,
+      624,
+      524,
       58,
-      191
+      191,
+      638,
+      637,
+      47,
+      460,
+      325,
+      461,
+      116,
+      103
     ]
   },
   "52": {
@@ -830,39 +699,18 @@
     "price": 15.95,
     "sku": 10039,
     "series": [
-      165,
-      47,
-      133,
-      167,
-      164
+      429,
+      164,
+      624,
+      524,
+      58,
+      191,
+      638,
+      637,
+      47
     ],
     "logo": "/img/logos/tracks/atlantamotorspeedway-logo.png",
     "group": 51
-  },
-  "94": {
-    "id": 94,
-    "name": "The Milwaukee Mile",
-    "config": "",
-    "categories": [
-      "oval"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10041,
-    "series": [
-      374,
-      616,
-      563,
-      593,
-      132,
-      165,
-      47,
-      133,
-      164,
-      53,
-      131
-    ],
-    "logo": "/img/logos/tracks/themilwaukeemile-logo.png"
   },
   "95": {
     "id": 95,
@@ -875,14 +723,22 @@
     "price": 15.95,
     "sku": 10042,
     "series": [
-      374,
-      616,
-      472,
-      530,
-      432,
       535,
-      260,
-      484
+      541,
+      551,
+      552,
+      201,
+      65,
+      472,
+      112,
+      584,
+      505,
+      353,
+      491,
+      502,
+      525,
+      572,
+      231
     ],
     "logo": "/img/logos/tracks/sebringinternationalraceway-logo.png",
     "skuGroup": {
@@ -891,14 +747,24 @@
       "97": "Club"
     },
     "skuSeries": [
-      374,
-      616,
-      472,
-      530,
-      432,
       535,
-      260,
-      484
+      541,
+      551,
+      552,
+      201,
+      65,
+      472,
+      112,
+      584,
+      505,
+      353,
+      491,
+      502,
+      525,
+      572,
+      231,
+      514,
+      519
     ]
   },
   "96": {
@@ -924,6 +790,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10042,
+    "series": [
+      514,
+      519
+    ],
     "logo": "/img/logos/tracks/sebringinternationalraceway-logo.png",
     "group": 95
   },
@@ -939,8 +809,7 @@
     "price": 15.95,
     "sku": 10055,
     "series": [
-      167,
-      131
+      637
     ],
     "logo": "/img/logos/tracks/bristolmotorspeedway-logo.png",
     "skuGroup": {
@@ -950,14 +819,14 @@
       "442": "Dirt"
     },
     "skuSeries": [
+      637,
+      32,
+      413,
+      638,
       167,
-      131,
-      47,
-      62,
-      229,
-      207,
-      190,
-      524
+      311,
+      308,
+      369
     ]
   },
   "103": {
@@ -972,11 +841,10 @@
     "price": 15.95,
     "sku": 10058,
     "series": [
-      132,
-      47,
-      62,
-      229,
-      207
+      624,
+      524,
+      413,
+      638
     ],
     "logo": "/img/logos/tracks/lasvegasmotorspeedway-logo.png",
     "skuGroup": {
@@ -988,11 +856,10 @@
       "114": "Road Course Combined"
     },
     "skuSeries": [
-      132,
-      47,
-      62,
-      229,
-      207
+      624,
+      524,
+      413,
+      638
     ]
   },
   "104": {
@@ -1009,10 +876,12 @@
     "sku": 10059,
     "series": [
       563,
-      132,
+      593,
       259,
-      413,
-      131
+      554,
+      103,
+      638,
+      62
     ],
     "logo": "/img/logos/tracks/phoenixinternationalraceway-logo.png",
     "skuGroup": {
@@ -1023,10 +892,16 @@
     },
     "skuSeries": [
       563,
-      132,
+      593,
       259,
-      413,
-      131,
+      554,
+      103,
+      638,
+      62,
+      562,
+      112,
+      584,
+      530,
       599,
       459,
       460,
@@ -1045,6 +920,12 @@
     "free": true,
     "price": 0,
     "sku": 10059,
+    "series": [
+      562,
+      112,
+      584,
+      530
+    ],
     "logo": "/img/logos/tracks/phoenixinternationalraceway-logo.png",
     "group": 104
   },
@@ -1124,17 +1005,12 @@
     "price": 15.95,
     "sku": 10065,
     "series": [
-      593,
-      47,
-      62,
-      229,
-      207,
-      164,
+      563,
+      167,
+      624,
       524,
-      413,
-      103,
-      58,
-      191
+      638,
+      637
     ],
     "logo": "/img/logos/tracks/darlingtonraceway-logo.png"
   },
@@ -1149,16 +1025,14 @@
     "price": 15.95,
     "sku": 10066,
     "series": [
-      429,
-      201,
-      47,
-      62,
-      229,
-      207,
       471,
       116,
       538,
-      413
+      164,
+      413,
+      638,
+      637,
+      47
     ],
     "logo": "/img/logos/tracks/talladegasuperspeedway-logo.png"
   },
@@ -1182,7 +1056,14 @@
       "121": "Oval",
       "122": "Road Course Combined"
     },
-    "skuSeries": []
+    "skuSeries": [
+      132,
+      103,
+      58,
+      191,
+      638,
+      62
+    ]
   },
   "118": {
     "id": 118,
@@ -1233,6 +1114,14 @@
     "free": false,
     "price": 5.25,
     "sku": 10067,
+    "series": [
+      132,
+      103,
+      58,
+      191,
+      638,
+      62
+    ],
     "logo": "/img/logos/tracks/texasmotorspeedway-logo.png",
     "group": 117
   },
@@ -1260,16 +1149,12 @@
     "price": 15.95,
     "sku": 10074,
     "series": [
-      132,
-      47,
-      62,
-      229,
-      207,
-      167,
+      164,
+      624,
       524,
-      103,
-      58,
-      191
+      413,
+      638,
+      47
     ],
     "logo": "/img/logos/tracks/chicagolandspeedway-logo.png"
   },
@@ -1284,7 +1169,9 @@
     "price": 5.25,
     "sku": 10075,
     "series": [
-      524
+      413,
+      638,
+      637
     ],
     "logo": "/img/logos/tracks/michiganinternationalspeedway-logo.png"
   },
@@ -1305,24 +1192,15 @@
       "128": "Short"
     },
     "skuSeries": [
-      530,
-      559,
-      557,
-      63,
-      430,
-      503,
-      74,
-      231,
       432,
       595,
-      591,
-      457,
-      419,
-      447,
-      539,
-      541,
-      201,
-      562
+      165,
+      133,
+      167,
+      285,
+      493,
+      34,
+      514
     ]
   },
   "127": {
@@ -1336,23 +1214,13 @@
     "price": 15.95,
     "sku": 10082,
     "series": [
-      530,
-      559,
-      557,
-      63,
-      430,
-      503,
-      74,
-      231,
       432,
       595,
-      591,
-      457,
-      419,
-      447,
-      539,
-      541,
-      201
+      165,
+      133,
+      167,
+      285,
+      493
     ],
     "logo": "/img/logos/tracks/roadatlanta-logo.png",
     "group": 126
@@ -1368,7 +1236,8 @@
     "price": 15.95,
     "sku": 10082,
     "series": [
-      562
+      34,
+      514
     ],
     "logo": "/img/logos/tracks/roadatlanta-logo.png",
     "group": 126
@@ -1393,24 +1262,12 @@
       "222": "Legends"
     },
     "skuSeries": [
-      593,
-      575,
-      132,
-      574,
-      47,
-      62,
-      229,
-      207,
+      563,
       471,
-      554,
-      190,
-      102,
-      417,
-      164,
-      524,
-      103,
-      58,
-      191
+      167,
+      634,
+      112,
+      584
     ]
   },
   "130": {
@@ -1437,24 +1294,9 @@
     "price": 15.95,
     "sku": 10106,
     "series": [
-      593,
-      575,
-      132,
-      574,
-      47,
-      62,
-      229,
-      207,
+      563,
       471,
-      554,
-      190,
-      102,
-      417,
-      164,
-      524,
-      103,
-      58,
-      191
+      167
     ],
     "logo": "/img/logos/tracks/newhampshiremotorspeedway-logo.png",
     "group": 129
@@ -1470,7 +1312,9 @@
     "price": 15.95,
     "sku": 10106,
     "series": [
-      554
+      634,
+      112,
+      584
     ],
     "logo": "/img/logos/tracks/newhampshiremotorspeedway-logo.png",
     "group": 129
@@ -1486,10 +1330,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10107,
-    "series": [
-      524,
-      413
-    ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "skuGroup": {
       "133": "NASCAR Oval - 2009",
@@ -1501,23 +1341,10 @@
       "522": "NASCAR Oval"
     },
     "skuSeries": [
-      524,
-      413,
-      201,
-      374,
-      616,
-      63,
-      237,
-      228,
-      444,
+      443,
       132,
-      62,
-      229,
-      207,
-      167,
-      103,
-      58,
-      191
+      74,
+      53
     ]
   },
   "134": {
@@ -1531,7 +1358,7 @@
     "price": 15.95,
     "sku": 10107,
     "series": [
-      201
+      443
     ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "group": 133
@@ -1546,6 +1373,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10107,
+    "series": [
+      443
+    ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "group": 133
   },
@@ -1561,7 +1391,10 @@
     "price": 5.25,
     "sku": 10108,
     "series": [
-      259
+      132,
+      259,
+      637,
+      62
     ],
     "logo": "/img/logos/tracks/poconoraceway-logo.png",
     "skuGroup": {
@@ -1572,7 +1405,10 @@
       "140": "International"
     },
     "skuSeries": [
-      259
+      132,
+      259,
+      637,
+      62
     ]
   },
   "137": {
@@ -1663,22 +1499,17 @@
     "price": 15.95,
     "sku": 10132,
     "series": [
-      579,
-      514,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
-      74,
-      231,
+      595,
+      331,
       591,
       457,
-      419,
       447,
       539,
-      521
+      541,
+      164,
+      579,
+      47,
+      353
     ],
     "logo": "/img/logos/tracks/canadiantiremotorsportspark-logo.png"
   },
@@ -1694,14 +1525,14 @@
     "price": 15.95,
     "sku": 10192,
     "series": [
+      596,
+      626,
+      498,
       619,
-      353,
-      430,
-      503,
-      432,
-      521,
-      34,
-      65
+      562,
+      519,
+      557,
+      285
     ],
     "logo": "/img/logos/tracks/brandshatchcircuit-logo.png",
     "skuGroup": {
@@ -1710,15 +1541,17 @@
       "290": "Rallycross"
     },
     "skuSeries": [
+      596,
+      626,
+      498,
       619,
-      353,
-      430,
-      503,
-      432,
-      521,
-      34,
-      65,
-      620,
+      562,
+      519,
+      557,
+      285,
+      634,
+      514,
+      63,
       460,
       325,
       461
@@ -1735,7 +1568,9 @@
     "price": 15.95,
     "sku": 10192,
     "series": [
-      620
+      634,
+      514,
+      63
     ],
     "logo": "/img/logos/tracks/brandshatchcircuit-logo.png",
     "group": 145
@@ -1763,20 +1598,21 @@
       "488": "Oostelijk"
     },
     "skuSeries": [
+      431,
+      456,
+      626,
+      551,
+      552,
+      536,
+      537,
+      260,
+      484,
       496,
       495,
       579,
       619,
-      559,
-      557,
-      596,
-      498,
-      431,
-      456,
-      65,
-      260,
-      484,
-      514
+      430,
+      503
     ]
   },
   "148": {
@@ -1802,6 +1638,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10198,
+    "series": [
+      431,
+      456
+    ],
     "logo": "/img/logos/tracks/circuitparkzandvoort-logo.png",
     "group": 147
   },
@@ -1842,114 +1682,14 @@
     "price": 15.95,
     "sku": 10202,
     "series": [
-      496,
-      495,
-      491,
-      502,
-      525,
-      572,
-      74,
-      285,
+      399,
+      405,
       594,
-      540
+      540,
+      496,
+      495
     ],
     "logo": "/img/logos/tracks/phillipislandcircuit-logo.png"
-  },
-  "153": {
-    "id": 153,
-    "name": "Mid-Ohio Sports Car Course",
-    "config": "Full Course",
-    "categories": [
-      "road",
-      "oval"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10212,
-    "series": [
-      374,
-      616,
-      285,
-      595,
-      443,
-      592,
-      165,
-      133
-    ],
-    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
-    "skuGroup": {
-      "153": "Full Course",
-      "154": "Chicane",
-      "155": "Short",
-      "156": "Oval",
-      "157": "Alt Oval"
-    },
-    "skuSeries": [
-      374,
-      616,
-      285,
-      595,
-      443,
-      592,
-      165,
-      133,
-      429
-    ]
-  },
-  "154": {
-    "id": 154,
-    "name": "Mid-Ohio Sports Car Course",
-    "config": "Chicane",
-    "categories": [
-      "road"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10212,
-    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
-    "group": 153
-  },
-  "155": {
-    "id": 155,
-    "name": "Mid-Ohio Sports Car Course",
-    "config": "Short",
-    "categories": [
-      "road"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10212,
-    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
-    "group": 153
-  },
-  "156": {
-    "id": 156,
-    "name": "Mid-Ohio Sports Car Course",
-    "config": "Oval",
-    "categories": [
-      "oval"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10212,
-    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
-    "group": 153
-  },
-  "157": {
-    "id": 157,
-    "name": "Mid-Ohio Sports Car Course",
-    "config": "Alt Oval",
-    "categories": [
-      "oval"
-    ],
-    "free": false,
-    "price": 15.95,
-    "sku": 10212,
-    "series": [
-      429
-    ],
-    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
-    "group": 153
   },
   "159": {
     "id": 159,
@@ -1975,17 +1715,13 @@
     "price": 0,
     "sku": 10216,
     "series": [
-      563,
-      575,
-      574,
       483,
       564,
       182,
       45,
       441,
       102,
-      417,
-      131
+      417
     ],
     "logo": "/img/logos/tracks/thompsonspeedwaymotorsportspark-logo.png"
   },
@@ -2000,9 +1736,9 @@
     "price": 15.95,
     "sku": 10223,
     "series": [
-      563,
-      47,
-      62
+      167,
+      413,
+      637
     ],
     "logo": "/img/logos/tracks/doverinternationalspeedway-logo.png"
   },
@@ -2016,6 +1752,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10228,
+    "series": [
+      431,
+      456
+    ],
     "logo": "/img/logos/tracks/circuitdespafrancorchamps-logo.png",
     "skuGroup": {
       "163": "Grand Prix Pits - 2010",
@@ -2027,43 +1767,40 @@
       "526": "Bike"
     },
     "skuSeries": [
-      620,
-      451,
-      496,
-      495,
-      619,
-      472,
-      514,
-      519,
-      530,
-      559,
-      557,
-      210,
-      299,
-      476,
+      431,
+      456,
       237,
       228,
       444,
-      535,
+      596,
       331,
       591,
       457,
       447,
       539,
-      498,
-      429,
-      431,
-      456,
-      551,
-      552,
+      626,
+      634,
+      521,
+      34,
+      451,
+      592,
+      65,
+      165,
+      133,
       536,
       537,
       260,
       484,
+      496,
+      495,
+      619,
+      472,
+      514,
+      210,
       579,
-      112,
-      584,
-      432
+      432,
+      551,
+      552
     ]
   },
   "164": {
@@ -2103,33 +1840,32 @@
     "price": 0,
     "sku": 10267,
     "series": [
+      594,
+      634,
+      455,
+      520,
+      443,
+      34,
+      540,
+      536,
+      537,
       139,
       571,
       514,
       519,
       112,
       584,
+      620,
       505,
       559,
       557,
       353,
-      210,
       430,
       503,
       491,
       502,
       525,
-      492,
-      399,
-      405,
-      594,
-      455,
-      520,
-      521,
-      34,
-      540,
-      551,
-      552
+      492
     ],
     "logo": "/img/logos/tracks/okayamainternationalcircuit-logo.png",
     "skuGroup": {
@@ -2137,35 +1873,33 @@
       "167": "Short"
     },
     "skuSeries": [
+      594,
+      634,
+      455,
+      520,
+      443,
+      34,
+      540,
+      536,
+      537,
       139,
       571,
       514,
       519,
       112,
       584,
+      620,
       505,
       559,
       557,
       353,
-      210,
       430,
       503,
       491,
       502,
       525,
       492,
-      399,
-      405,
-      594,
-      455,
-      520,
-      521,
-      34,
-      540,
-      551,
-      552,
-      562,
-      493
+      625
     ]
   },
   "167": {
@@ -2179,8 +1913,10 @@
     "price": 0,
     "sku": 10267,
     "series": [
-      562,
-      493
+      625,
+      139,
+      571,
+      559
     ],
     "logo": "/img/logos/tracks/okayamainternationalcircuit-logo.png",
     "group": 166
@@ -2196,32 +1932,20 @@
     "price": 15.95,
     "sku": 10282,
     "series": [
+      299,
+      476,
+      594,
+      521,
+      498,
+      540,
+      65,
+      260,
+      484,
       496,
       495,
       579,
       472,
-      112,
-      584,
-      559,
-      557,
-      353,
-      491,
-      502,
-      525,
-      572,
-      432,
-      237,
-      228,
-      444,
-      594,
-      535,
-      540,
-      201,
-      65,
-      536,
-      537,
-      260,
-      484
+      530
     ],
     "logo": "/img/logos/tracks/suzukainternationalracingcourse-logo.png",
     "skuGroup": {
@@ -2232,32 +1956,20 @@
       "176": "West w/chicane"
     },
     "skuSeries": [
+      299,
+      476,
+      594,
+      521,
+      498,
+      540,
+      65,
+      260,
+      484,
       496,
       495,
       579,
       472,
-      112,
-      584,
-      559,
-      557,
-      353,
-      491,
-      502,
-      525,
-      572,
-      432,
-      237,
-      228,
-      444,
-      594,
-      535,
-      540,
-      201,
-      65,
-      536,
-      537,
-      260,
-      484
+      530
     ]
   },
   "169": {
@@ -2273,7 +1985,11 @@
     "price": 15.95,
     "sku": 10283,
     "series": [
-      593
+      429,
+      593,
+      624,
+      524,
+      131
     ],
     "logo": "/img/logos/tracks/iowaspeedway-logo.png",
     "skuGroup": {
@@ -2285,17 +2001,15 @@
       "559": "Oval"
     },
     "skuSeries": [
+      429,
       593,
+      624,
+      524,
+      131,
+      32,
       460,
       325,
       461,
-      47,
-      62,
-      229,
-      207,
-      167,
-      103,
-      131,
       58,
       191
     ]
@@ -2323,6 +2037,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10283,
+    "series": [
+      32
+    ],
     "logo": "/img/logos/tracks/iowaspeedway-logo.png",
     "group": 169
   },
@@ -2401,6 +2118,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10107,
+    "series": [
+      132
+    ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "group": 133
   },
@@ -2415,18 +2135,14 @@
     "price": 15.95,
     "sku": 10349,
     "series": [
-      374,
-      616,
-      496,
-      495,
-      112,
-      584,
-      505,
       399,
       405,
       595,
-      429,
-      47
+      634,
+      498,
+      496,
+      495,
+      74
     ],
     "logo": "/img/logos/tracks/longbeachstreetcircuit-logo.png"
   },
@@ -2441,19 +2157,18 @@
     "price": 0,
     "sku": 10290,
     "series": [
-      139,
-      571,
-      519,
-      353,
-      430,
-      503,
-      399,
-      405,
-      432,
+      299,
+      476,
       596,
+      626,
+      634,
       455,
       520,
-      542
+      542,
+      514,
+      557,
+      63,
+      493
     ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "skuGroup": {
@@ -2467,29 +2182,33 @@
       "187": "Island Historic"
     },
     "skuSeries": [
-      139,
-      571,
-      519,
-      353,
-      430,
-      503,
-      399,
-      405,
-      432,
+      299,
+      476,
       596,
+      626,
+      634,
       455,
       520,
       542,
+      514,
+      557,
       63,
       493,
-      620,
-      443,
+      625,
+      139,
+      571,
+      559,
+      32,
+      491,
+      502,
+      525,
+      572,
       505,
-      285,
-      231,
-      551,
-      552,
-      562
+      430,
+      503,
+      34,
+      562,
+      519
     ]
   },
   "181": {
@@ -2503,10 +2222,10 @@
     "price": 0,
     "sku": 10290,
     "series": [
+      625,
       139,
       571,
-      63,
-      493
+      559
     ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "group": 180
@@ -2522,7 +2241,7 @@
     "price": 0,
     "sku": 10290,
     "series": [
-      620
+      32
     ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "group": 180
@@ -2551,7 +2270,10 @@
     "price": 0,
     "sku": 10290,
     "series": [
-      443
+      491,
+      502,
+      525,
+      572
     ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "group": 180
@@ -2568,10 +2290,8 @@
     "sku": 10290,
     "series": [
       505,
-      285,
-      231,
-      551,
-      552
+      430,
+      503
     ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "group": 180
@@ -2586,9 +2306,6 @@
     "free": true,
     "price": 0,
     "sku": 10290,
-    "series": [
-      562
-    ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "group": 180
   },
@@ -2602,6 +2319,11 @@
     "free": true,
     "price": 0,
     "sku": 10290,
+    "series": [
+      34,
+      562,
+      519
+    ],
     "logo": "/img/logos/tracks/oultonparkcircuit-logo.png",
     "group": 180
   },
@@ -2616,8 +2338,8 @@
     "price": 5.25,
     "sku": 10293,
     "series": [
-      413,
-      53
+      103,
+      62
     ],
     "logo": "/img/logos/tracks/kentuckyspeedway-logo.png",
     "skuGroup": {
@@ -2625,8 +2347,8 @@
       "189": "Legends"
     },
     "skuSeries": [
-      413,
-      53
+      103,
+      62
     ]
   },
   "189": {
@@ -2653,9 +2375,14 @@
     "price": 12.95,
     "sku": 10298,
     "series": [
-      575,
-      574,
-      190
+      167,
+      45,
+      441,
+      102,
+      417,
+      223,
+      416,
+      131
     ],
     "logo": "/img/logos/tracks/newsmyrnaspeedway-logo.png"
   },
@@ -2670,12 +2397,10 @@
     "price": 15.95,
     "sku": 10299,
     "series": [
-      47,
-      62,
-      229,
-      207,
+      201,
       471,
       116,
+      167,
       538,
       164,
       103,
@@ -2696,16 +2421,29 @@
     "price": 15.95,
     "sku": 10299,
     "series": [
-      112,
-      584,
-      530,
       432,
-      331,
+      237,
+      228,
+      444,
+      595,
+      535,
       591,
       457,
+      419,
       447,
       539,
-      592
+      413,
+      514,
+      530,
+      353,
+      63,
+      210,
+      430,
+      503,
+      491,
+      502,
+      525,
+      572
     ],
     "logo": "/img/logos/tracks/daytonainternationalspeedway-logo.png",
     "group": 26
@@ -2748,16 +2486,13 @@
     "price": 15.95,
     "sku": 10309,
     "series": [
-      63,
       594,
-      331,
       591,
       457,
+      419,
       447,
       539,
-      540,
-      592,
-      554
+      540
     ],
     "logo": "/img/logos/tracks/motegi-logo.png",
     "skuGroup": {
@@ -2767,17 +2502,18 @@
       "198": "Oval"
     },
     "skuSeries": [
-      63,
       594,
-      331,
       591,
       457,
+      419,
       447,
       539,
       540,
-      592,
-      554,
-      429
+      557,
+      593,
+      53,
+      58,
+      191
     ]
   },
   "196": {
@@ -2790,6 +2526,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10309,
+    "series": [
+      557
+    ],
     "logo": "/img/logos/tracks/motegi-logo.png",
     "group": 195
   },
@@ -2817,8 +2556,10 @@
     "price": 15.95,
     "sku": 10309,
     "series": [
-      429,
-      554
+      593,
+      53,
+      58,
+      191
     ],
     "logo": "/img/logos/tracks/motegi-logo.png",
     "group": 195
@@ -2834,8 +2575,13 @@
     "price": 15.95,
     "sku": 10317,
     "series": [
-      620,
-      542
+      299,
+      476,
+      596,
+      535,
+      626,
+      557,
+      493
     ],
     "logo": "/img/logos/tracks/circuitzolder-logo.png",
     "skuGroup": {
@@ -2843,10 +2589,15 @@
       "200": "Alternate"
     },
     "skuSeries": [
-      620,
-      542,
+      299,
+      476,
+      596,
+      535,
+      626,
+      557,
+      493,
       579,
-      74
+      620
     ]
   },
   "200": {
@@ -2861,7 +2612,7 @@
     "sku": 10317,
     "series": [
       579,
-      74
+      620
     ],
     "logo": "/img/logos/tracks/circuitzolder-logo.png",
     "group": 199
@@ -2877,17 +2628,17 @@
     "price": 0,
     "sku": 10318,
     "series": [
-      563,
-      575,
-      574,
+      593,
       483,
       564,
       182,
-      33,
-      440,
-      45,
-      441,
-      32
+      102,
+      417,
+      32,
+      223,
+      416,
+      53,
+      131
     ],
     "logo": "/img/logos/tracks/langleyspeedway-logo.png"
   },
@@ -2902,23 +2653,20 @@
     "price": 0,
     "sku": 10319,
     "series": [
-      112,
-      584,
-      530,
-      559,
-      557,
-      210,
       399,
       405,
-      237,
-      228,
-      444,
       594,
+      625,
       455,
       520,
-      521,
-      34,
-      540
+      540,
+      429,
+      431,
+      456,
+      592,
+      201,
+      519,
+      63
     ],
     "logo": "/img/logos/tracks/oranparkraceway-logo.png",
     "skuGroup": {
@@ -2930,25 +2678,21 @@
       "211": "Moto"
     },
     "skuSeries": [
-      112,
-      584,
-      530,
-      559,
-      557,
-      210,
       399,
       405,
-      237,
-      228,
-      444,
       594,
+      625,
       455,
       520,
-      521,
-      34,
       540,
+      429,
+      431,
+      456,
+      592,
+      201,
+      519,
       63,
-      443
+      521
     ]
   },
   "203": {
@@ -2962,6 +2706,14 @@
     "free": false,
     "price": 15.95,
     "sku": 10328,
+    "series": [
+      167,
+      624,
+      524,
+      103,
+      637,
+      62
+    ],
     "logo": "/img/logos/tracks/rockinghamspeedway-logo.png",
     "skuGroup": {
       "203": "Oval - 2012",
@@ -2971,10 +2723,17 @@
       "583": "Oval"
     },
     "skuSeries": [
-      593,
-      47,
+      167,
+      624,
+      524,
+      103,
+      637,
       62,
-      53
+      164,
+      413,
+      58,
+      191,
+      47
     ]
   },
   "204": {
@@ -3039,10 +2798,6 @@
     "free": true,
     "price": 0,
     "sku": 10319,
-    "series": [
-      63,
-      443
-    ],
     "logo": "/img/logos/tracks/oranparkraceway-logo.png",
     "group": 202
   },
@@ -3082,6 +2837,9 @@
     "free": true,
     "price": 0,
     "sku": 10319,
+    "series": [
+      521
+    ],
     "logo": "/img/logos/tracks/oranparkraceway-logo.png",
     "group": 202
   },
@@ -3096,22 +2854,32 @@
     "price": 15.95,
     "sku": 10340,
     "series": [
-      496,
-      495,
-      579,
-      514,
-      210,
-      74,
       299,
       476,
+      535,
       331,
       591,
       457,
       447,
       539,
-      541,
+      521,
+      536,
+      537,
       260,
-      484
+      484,
+      496,
+      495,
+      579,
+      530,
+      505,
+      430,
+      503,
+      491,
+      502,
+      525,
+      492,
+      493,
+      231
     ],
     "logo": "/img/logos/tracks/autodromojosecarlospace-logo.png",
     "skuGroup": {
@@ -3119,22 +2887,32 @@
       "213": "Moto"
     },
     "skuSeries": [
-      496,
-      495,
-      579,
-      514,
-      210,
-      74,
       299,
       476,
+      535,
       331,
       591,
       457,
       447,
       539,
-      541,
+      521,
+      536,
+      537,
       260,
-      484
+      484,
+      496,
+      495,
+      579,
+      530,
+      505,
+      430,
+      503,
+      491,
+      502,
+      525,
+      492,
+      493,
+      231
     ]
   },
   "213": {
@@ -3162,10 +2940,7 @@
     "price": 15.95,
     "sku": 10350,
     "series": [
-      47,
-      62,
-      229,
-      207,
+      132,
       413
     ],
     "logo": "/img/logos/tracks/kansasspeedway-logo.png",
@@ -3175,10 +2950,7 @@
       "216": "Infield Road Course"
     },
     "skuSeries": [
-      47,
-      62,
-      229,
-      207,
+      132,
       413
     ]
   },
@@ -3232,21 +3004,18 @@
     "price": 15.95,
     "sku": 10352,
     "series": [
-      374,
-      616,
+      299,
+      476,
+      541,
+      65,
+      260,
+      484,
       496,
       495,
       579,
-      231,
-      399,
-      405,
-      535,
-      521,
-      551,
-      552,
-      592,
-      165,
-      133
+      620,
+      210,
+      74
     ],
     "logo": "/img/logos/tracks/circuitgillesvilleneuve-logo.png"
   },
@@ -3261,23 +3030,31 @@
     "price": 15.95,
     "sku": 10355,
     "series": [
-      514,
-      505,
-      353,
-      210,
       399,
       405,
-      299,
-      476,
+      432,
       237,
       228,
       444,
       594,
       535,
+      521,
+      34,
       540,
-      551,
-      552,
-      201
+      592,
+      167,
+      514,
+      519,
+      505,
+      353,
+      63,
+      430,
+      503,
+      491,
+      502,
+      525,
+      492,
+      74
     ],
     "logo": "/img/logos/tracks/mountpanoramacircuit-logo.png"
   },
@@ -3323,9 +3100,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10106,
-    "series": [
-      190
-    ],
     "logo": "/img/logos/tracks/newhampshiremotorspeedway-logo.png",
     "group": 129
   },
@@ -3367,16 +3141,16 @@
     "price": 15.95,
     "sku": 10359,
     "series": [
-      429,
+      132,
       165,
-      47,
       133,
       471,
       116,
-      524,
-      413,
+      103,
       58,
-      191
+      191,
+      638,
+      62
     ],
     "logo": "/img/logos/tracks/autoclubspeedway-logo.png",
     "skuGroup": {
@@ -3386,16 +3160,17 @@
       "228": "Interior"
     },
     "skuSeries": [
-      429,
+      132,
       165,
-      47,
       133,
       471,
       116,
-      524,
-      413,
+      103,
       58,
-      191
+      191,
+      638,
+      62,
+      285
     ]
   },
   "226": {
@@ -3408,6 +3183,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10359,
+    "series": [
+      285
+    ],
     "logo": "/img/logos/tracks/autoclubspeedway-logo.png",
     "group": 225
   },
@@ -3448,10 +3226,13 @@
     "price": 15.95,
     "sku": 10361,
     "series": [
+      595,
+      536,
+      537,
+      260,
+      484,
       496,
-      495,
-      63,
-      595
+      495
     ],
     "logo": "/img/logos/tracks/circuitoftheamericas-logo.png",
     "skuGroup": {
@@ -3461,14 +3242,16 @@
       "579": "NASCAR West"
     },
     "skuSeries": [
+      595,
+      536,
+      537,
+      260,
+      484,
       496,
       495,
-      63,
-      595,
-      47,
-      62,
-      229,
-      207
+      103,
+      58,
+      191
     ]
   },
   "230": {
@@ -3509,16 +3292,12 @@
     "price": 12.95,
     "sku": 10365,
     "series": [
-      575,
-      574,
-      47,
-      62,
-      167,
-      102,
-      417,
+      593,
+      190,
+      32,
       223,
       416,
-      164,
+      53,
       131
     ],
     "logo": "/img/logos/tracks/lucasoilraceway-logo.png",
@@ -3527,16 +3306,12 @@
       "304": "Rallycross"
     },
     "skuSeries": [
-      575,
-      574,
-      47,
-      62,
-      167,
-      102,
-      417,
+      593,
+      190,
+      32,
       223,
       416,
-      164,
+      53,
       131,
       460,
       325,
@@ -3553,17 +3328,32 @@
     "free": false,
     "price": 15.95,
     "sku": 10371,
+    "series": [
+      299,
+      476,
+      626,
+      519,
+      503
+    ],
     "logo": "/img/logos/tracks/doningtonparkracingcircuit-logo.png",
     "skuGroup": {
       "233": "Grand Prix",
       "234": "National"
     },
     "skuSeries": [
-      620,
-      562,
+      299,
+      476,
+      626,
       519,
-      521,
-      34
+      503,
+      542,
+      620,
+      210,
+      430,
+      491,
+      502,
+      525,
+      492
     ]
   },
   "234": {
@@ -3577,11 +3367,14 @@
     "price": 15.95,
     "sku": 10371,
     "series": [
+      542,
       620,
-      562,
-      519,
-      521,
-      34
+      210,
+      430,
+      491,
+      502,
+      525,
+      492
     ],
     "logo": "/img/logos/tracks/doningtonparkracingcircuit-logo.png",
     "group": 233
@@ -3597,26 +3390,21 @@
     "free": false,
     "price": 12.95,
     "sku": 10376,
-    "series": [
-      112,
-      584
-    ],
     "logo": "/img/logos/tracks/worldwidetechnologyraceway-logo.png",
     "skuGroup": {
       "238": "Road Course",
       "560": "Oval"
     },
     "skuSeries": [
-      112,
-      584,
-      374,
-      616,
-      47,
-      62,
-      229,
-      207,
+      563,
+      593,
+      132,
+      165,
+      133,
       471,
-      413
+      624,
+      524,
+      53
     ]
   },
   "239": {
@@ -3631,27 +3419,22 @@
     "price": 15.95,
     "sku": 10383,
     "series": [
-      496,
-      495,
-      353,
-      63,
-      299,
-      476,
-      535,
-      591,
-      457,
-      419,
-      447,
-      539,
-      498,
+      237,
+      228,
+      444,
+      596,
+      634,
       431,
       456,
       551,
       552,
+      65,
       536,
       537,
       260,
-      484
+      484,
+      496,
+      495
     ],
     "logo": "/img/logos/tracks/autodromonazionalemonza-logo.png",
     "skuGroup": {
@@ -3666,30 +3449,25 @@
       "247": "Combined"
     },
     "skuSeries": [
-      496,
-      495,
-      353,
-      63,
-      299,
-      476,
-      535,
-      591,
-      457,
-      419,
-      447,
-      539,
-      498,
+      237,
+      228,
+      444,
+      596,
+      634,
       431,
       456,
       551,
       552,
+      65,
       536,
       537,
       260,
       484,
+      496,
+      495,
+      521,
+      32,
       579,
-      34,
-      65,
       116
     ]
   },
@@ -3703,6 +3481,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10383,
+    "series": [
+      521
+    ],
     "logo": "/img/logos/tracks/autodromonazionalemonza-logo.png",
     "group": 239
   },
@@ -3716,6 +3497,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10383,
+    "series": [
+      32
+    ],
     "logo": "/img/logos/tracks/autodromonazionalemonza-logo.png",
     "group": 239
   },
@@ -3756,9 +3540,7 @@
     "price": 15.95,
     "sku": 10383,
     "series": [
-      579,
-      34,
-      65
+      579
     ],
     "logo": "/img/logos/tracks/autodromonazionalemonza-logo.png",
     "group": 239
@@ -3816,14 +3598,10 @@
     "price": 12.95,
     "sku": 10390,
     "series": [
-      575,
-      574,
       33,
       440,
-      554,
-      223,
-      416,
-      53,
+      102,
+      417,
       131
     ],
     "logo": "/img/logos/tracks/fiveflagsspeedway-logo.png"
@@ -3839,13 +3617,11 @@
     "price": 15.95,
     "sku": 10395,
     "series": [
+      201,
       579,
-      505,
       526,
       210,
-      231,
-      201,
-      65
+      74
     ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "skuGroup": {
@@ -3853,13 +3629,11 @@
       "253": "Touristenfahrten"
     },
     "skuSeries": [
+      201,
       579,
-      505,
       526,
       210,
-      231,
-      201,
-      65
+      74
     ]
   },
   "250": {
@@ -3873,12 +3647,19 @@
     "price": 15.95,
     "sku": 10396,
     "series": [
-      451,
+      237,
+      228,
+      444,
+      596,
+      521,
+      429,
+      65,
+      536,
+      537,
       496,
       495,
       472,
-      596,
-      542
+      210
     ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "skuGroup": {
@@ -3890,21 +3671,29 @@
       "261": "Müllenbachschleife"
     },
     "skuSeries": [
-      451,
+      237,
+      228,
+      444,
+      596,
+      521,
+      429,
+      65,
+      536,
+      537,
       496,
       495,
       472,
-      596,
-      542,
+      210,
+      431,
+      456,
+      451,
+      505,
       430,
       503,
-      74,
-      285,
-      231,
-      536,
-      537,
-      63,
-      620,
+      491,
+      502,
+      525,
+      492,
       619
     ]
   },
@@ -3919,8 +3708,11 @@
     "price": 0,
     "sku": 0,
     "series": [
-      535,
-      429
+      299,
+      476,
+      432,
+      620,
+      285
     ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "skuGroup": {
@@ -3930,10 +3722,13 @@
       "264": "Gesamtstrecke Long"
     },
     "skuSeries": [
-      535,
-      429,
+      299,
+      476,
+      432,
+      620,
+      285,
       275,
-      432
+      34
     ]
   },
   "253": {
@@ -3960,13 +3755,16 @@
     "price": 15.95,
     "sku": 10396,
     "series": [
+      431,
+      456,
+      451,
+      505,
       430,
       503,
-      74,
-      285,
-      231,
-      536,
-      537
+      491,
+      502,
+      525,
+      492
     ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "group": 250
@@ -3982,19 +3780,15 @@
     "price": 0,
     "sku": 10401,
     "series": [
-      563,
-      593,
-      575,
-      574,
       564,
       182,
       33,
       440,
-      190,
-      102,
-      417,
+      45,
+      441,
       32,
-      131
+      223,
+      416
     ],
     "logo": "/img/logos/tracks/southernnationalmotorsportspark-logo.png"
   },
@@ -4008,9 +3802,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10396,
-    "series": [
-      63
-    ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "group": 250
   },
@@ -4025,7 +3816,6 @@
     "price": 15.95,
     "sku": 10396,
     "series": [
-      620,
       619
     ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
@@ -4068,8 +3858,7 @@
     "price": 0,
     "sku": 0,
     "series": [
-      275,
-      432
+      275
     ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "group": 252
@@ -4097,6 +3886,9 @@
     "free": false,
     "price": 0,
     "sku": 0,
+    "series": [
+      34
+    ],
     "logo": "/img/logos/tracks/nurburgring-logo.png",
     "group": 252
   },
@@ -4111,20 +3903,19 @@
     "price": 15.95,
     "sku": 10403,
     "series": [
+      596,
+      535,
+      331,
+      591,
+      457,
+      447,
+      539,
+      201,
+      260,
+      484,
       496,
       495,
-      579,
-      430,
-      503,
-      491,
-      502,
-      525,
-      572,
-      74,
-      299,
-      476,
-      535,
-      542
+      579
     ],
     "logo": "/img/logos/tracks/autodromointernazionaleenzoedinoferrari-logo.png",
     "skuGroup": {
@@ -4132,21 +3923,19 @@
       "267": "Moto"
     },
     "skuSeries": [
+      596,
+      535,
+      331,
+      591,
+      457,
+      447,
+      539,
+      201,
+      260,
+      484,
       496,
       495,
-      579,
-      430,
-      503,
-      491,
-      502,
-      525,
-      572,
-      74,
-      299,
-      476,
-      535,
-      542,
-      231
+      579
     ]
   },
   "267": {
@@ -4159,9 +3948,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10403,
-    "series": [
-      231
-    ],
     "logo": "/img/logos/tracks/autodromointernazionaleenzoedinoferrari-logo.png",
     "group": 266
   },
@@ -4176,45 +3962,35 @@
     "price": 15.95,
     "sku": 10407,
     "series": [
-      530,
-      491,
-      502,
-      525,
-      572,
       432,
       237,
       228,
       444,
       535,
-      331,
-      591,
-      457,
-      447,
-      539,
-      429
+      505
     ],
     "logo": "/img/logos/tracks/circuitdes24heuresdumans-logo.png",
     "skuGroup": {
       "268": "24 Heures du Mans",
-      "269": "Historic"
+      "269": "Historic",
+      "605": "Bugatti Circuit"
     },
     "skuSeries": [
-      530,
-      491,
-      502,
-      525,
-      572,
       432,
       237,
       228,
       444,
       535,
-      331,
-      591,
-      457,
-      447,
-      539,
-      429
+      505,
+      626,
+      634,
+      498,
+      542,
+      551,
+      552,
+      557,
+      493,
+      231
     ]
   },
   "269": {
@@ -4241,13 +4017,12 @@
     "price": 12.95,
     "sku": 10413,
     "series": [
-      575,
-      574,
-      45,
-      441,
+      33,
+      440,
+      102,
+      417,
       223,
-      416,
-      53
+      416
     ],
     "logo": "/img/logos/tracks/thebullring-logo.png"
   },
@@ -4262,8 +4037,7 @@
     "price": 12.95,
     "sku": 10415,
     "series": [
-      500,
-      501,
+      554,
       315,
       292,
       291,
@@ -4299,17 +4073,15 @@
     "price": 12.95,
     "sku": 10416,
     "series": [
-      500,
-      501,
-      292,
-      305,
-      515,
-      576,
-      442,
-      428,
-      518,
+      291,
+      466,
+      311,
+      310,
       307,
-      458
+      458,
+      309,
+      308,
+      369
     ],
     "logo": "/img/logos/tracks/williamsgrovespeedway-logo.png"
   },
@@ -4324,23 +4096,26 @@
     "price": 0,
     "sku": 10019,
     "series": [
-      500,
-      501,
-      167,
+      554,
       567,
       446,
       315,
       292,
       291,
       466,
-      311,
-      327,
-      516,
       305,
       515,
+      306,
+      517,
+      576,
+      442,
       428,
       518,
-      462
+      307,
+      458,
+      462,
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/usainternationalspeedway-logo.png",
     "group": 16
@@ -4356,15 +4131,16 @@
     "price": 15.95,
     "sku": 10422,
     "series": [
-      132,
-      47,
-      62,
-      229,
-      207,
       471,
       116,
-      103,
-      53
+      167,
+      164,
+      624,
+      524,
+      53,
+      58,
+      191,
+      47
     ],
     "logo": "/img/logos/tracks/michiganinternationalspeedway-logo.png"
   },
@@ -4379,15 +4155,9 @@
     "price": 15.95,
     "sku": 10423,
     "series": [
-      132,
       165,
-      47,
       133,
-      62,
-      229,
-      207,
       471,
-      524,
       53
     ],
     "logo": "/img/logos/tracks/poconoraceway-logo.png"
@@ -4403,8 +4173,6 @@
     "price": 12.95,
     "sku": 10427,
     "series": [
-      500,
-      501,
       292,
       291,
       466,
@@ -4416,6 +4184,8 @@
       517,
       576,
       442,
+      428,
+      518,
       307,
       458,
       309,
@@ -4435,14 +4205,15 @@
     "price": 12.95,
     "sku": 10430,
     "series": [
-      575,
-      574,
+      593,
       33,
       440,
+      554,
       45,
       441,
-      223,
-      416
+      103,
+      53,
+      62
     ],
     "logo": "/img/logos/tracks/myrtlebeachspeedway-logo.png"
   },
@@ -4470,8 +4241,6 @@
     "price": 0,
     "sku": 10020,
     "series": [
-      500,
-      501,
       567,
       446,
       550,
@@ -4585,6 +4354,7 @@
     "series": [
       599,
       459,
+      460,
       325,
       461
     ],
@@ -4602,9 +4372,9 @@
     "price": 0,
     "sku": 10434,
     "series": [
-      562,
-      530,
-      542
+      521,
+      498,
+      63
     ],
     "logo": "/img/logos/tracks/snettertonnationalspeedway-logo.png",
     "skuGroup": {
@@ -4613,12 +4383,11 @@
       "299": "100"
     },
     "skuSeries": [
-      562,
-      530,
+      521,
+      498,
+      63,
       542,
-      620,
-      493,
-      519
+      620
     ]
   },
   "298": {
@@ -4632,8 +4401,8 @@
     "price": 0,
     "sku": 10434,
     "series": [
-      620,
-      493
+      542,
+      620
     ],
     "logo": "/img/logos/tracks/snettertonnationalspeedway-logo.png",
     "group": 297
@@ -4648,9 +4417,6 @@
     "free": true,
     "price": 0,
     "sku": 10434,
-    "series": [
-      519
-    ],
     "logo": "/img/logos/tracks/snettertonnationalspeedway-logo.png",
     "group": 297
   },
@@ -4665,8 +4431,6 @@
     "price": 0,
     "sku": 10435,
     "series": [
-      500,
-      501,
       567,
       446,
       550,
@@ -4676,7 +4440,6 @@
       291,
       466,
       553,
-      311,
       327,
       516,
       305,
@@ -4723,21 +4486,19 @@
     "price": 12.95,
     "sku": 10437,
     "series": [
-      500,
-      501,
-      554,
       292,
       291,
-      466,
       311,
       305,
       515,
-      310,
       306,
       517,
+      576,
+      442,
+      428,
+      518,
       307,
       458,
-      309,
       308,
       369
     ],
@@ -4777,6 +4538,7 @@
     "sku": 10027,
     "series": [
       460,
+      325,
       461
     ],
     "logo": "/img/logos/tracks/sonomaraceway-logo.png",
@@ -4794,16 +4556,10 @@
     },
     "skuSeries": [
       460,
+      325,
       461,
-      62,
-      229,
-      207,
-      554,
-      32,
-      103,
-      58,
-      191,
-      595
+      595,
+      74
     ]
   },
   "314": {
@@ -4817,8 +4573,6 @@
     "price": 12.95,
     "sku": 10441,
     "series": [
-      500,
-      501,
       315,
       292,
       291,
@@ -4833,6 +4587,8 @@
       442,
       428,
       518,
+      307,
+      458,
       309,
       308,
       369
@@ -4850,11 +4606,10 @@
     "price": 15.95,
     "sku": 10443,
     "series": [
-      374,
-      616,
-      285,
       399,
-      405
+      405,
+      34,
+      429
     ],
     "logo": "/img/logos/tracks/belleisle-logo.png"
   },
@@ -4869,16 +4624,11 @@
     "price": 12.95,
     "sku": 10446,
     "series": [
-      500,
-      501,
-      305,
-      515,
+      291,
       310,
-      576,
-      442,
-      309,
-      308,
-      369
+      306,
+      517,
+      309
     ],
     "logo": "/img/logos/tracks/kokomospeedway-logo.png",
     "skuGroup": {
@@ -4886,16 +4636,11 @@
       "514": "Tires out"
     },
     "skuSeries": [
-      500,
-      501,
-      305,
-      515,
+      291,
       310,
-      576,
-      442,
+      306,
+      517,
       309,
-      308,
-      369,
       327,
       516
     ]
@@ -4911,7 +4656,7 @@
     "price": 15.95,
     "sku": 10039,
     "series": [
-      325
+      460
     ],
     "logo": "/img/logos/tracks/atlantamotorspeedway-logo.png",
     "group": 51
@@ -4927,7 +4672,6 @@
     "price": 15.95,
     "sku": 10039,
     "series": [
-      460,
       325,
       461
     ],
@@ -4945,18 +4689,21 @@
     "price": 0,
     "sku": 10448,
     "series": [
-      139,
-      571,
-      519,
-      285,
-      493,
       594,
+      625,
       455,
       520,
-      443,
       498,
       540,
-      592
+      139,
+      571,
+      112,
+      584,
+      559,
+      210,
+      430,
+      503,
+      231
     ],
     "logo": "/img/logos/tracks/tsukuba-logo.png",
     "skuGroup": {
@@ -4969,20 +4716,23 @@
       "333": "1000 Full Reverse"
     },
     "skuSeries": [
-      139,
-      571,
-      519,
-      285,
-      493,
       594,
+      625,
       455,
       520,
-      443,
       498,
       540,
-      592,
-      63,
-      562
+      139,
+      571,
+      112,
+      584,
+      559,
+      210,
+      430,
+      503,
+      231,
+      562,
+      443
     ]
   },
   "325": {
@@ -4995,9 +4745,6 @@
     "free": true,
     "price": 0,
     "sku": 10448,
-    "series": [
-      63
-    ],
     "logo": "/img/logos/tracks/tsukuba-logo.png",
     "group": 324
   },
@@ -5024,6 +4771,9 @@
     "free": true,
     "price": 0,
     "sku": 10448,
+    "series": [
+      562
+    ],
     "logo": "/img/logos/tracks/tsukuba-logo.png",
     "group": 324
   },
@@ -5037,6 +4787,9 @@
     "free": true,
     "price": 0,
     "sku": 10448,
+    "series": [
+      443
+    ],
     "logo": "/img/logos/tracks/tsukuba-logo.png",
     "group": 324
   },
@@ -5050,9 +4803,6 @@
     "free": true,
     "price": 0,
     "sku": 10448,
-    "series": [
-      562
-    ],
     "logo": "/img/logos/tracks/tsukuba-logo.png",
     "group": 324
   },
@@ -5070,7 +4820,8 @@
       315,
       553,
       327,
-      516
+      516,
+      426
     ],
     "logo": "/img/logos/tracks/chilibowl-logo.png"
   },
@@ -5085,10 +4836,10 @@
     "price": 0,
     "sku": 10454,
     "series": [
-      464,
       462,
       588,
-      463
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/wildwest-logo.png"
   },
@@ -5116,9 +4867,9 @@
     "price": 12.95,
     "sku": 10456,
     "series": [
-      464,
       588,
-      463
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/wildhorse-logo.png"
   },
@@ -5133,21 +4884,22 @@
     "price": 15.95,
     "sku": 10424,
     "series": [
-      496,
-      495,
-      210,
-      74,
-      231,
-      498,
+      237,
+      228,
+      444,
+      596,
+      535,
+      429,
       431,
       456,
       551,
       552,
-      592,
       536,
       537,
       260,
-      484
+      484,
+      496,
+      495
     ],
     "logo": "/img/logos/tracks/silverstone-logo.png",
     "skuGroup": {
@@ -5156,22 +4908,28 @@
       "343": "National"
     },
     "skuSeries": [
-      496,
-      495,
-      210,
-      74,
-      231,
-      498,
+      237,
+      228,
+      444,
+      596,
+      535,
+      429,
       431,
       456,
       551,
       552,
-      592,
       536,
       537,
       260,
       484,
-      620
+      496,
+      495,
+      626,
+      521,
+      542,
+      201,
+      519,
+      530
     ]
   },
   "342": {
@@ -5184,6 +4942,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10424,
+    "series": [
+      626,
+      521
+    ],
     "logo": "/img/logos/tracks/silverstone-logo.png",
     "group": 341
   },
@@ -5198,7 +4960,10 @@
     "price": 15.95,
     "sku": 10424,
     "series": [
-      620
+      542,
+      201,
+      519,
+      530
     ],
     "logo": "/img/logos/tracks/silverstone-logo.png",
     "group": 341
@@ -5214,15 +4979,11 @@
     "price": 12.95,
     "sku": 10460,
     "series": [
-      500,
-      501,
+      292,
+      311,
       327,
       516,
       310,
-      576,
-      442,
-      307,
-      458,
       309,
       308,
       369
@@ -5241,12 +5002,7 @@
     "price": 15.95,
     "sku": 10462,
     "series": [
-      451,
-      299,
-      476,
-      498,
-      551,
-      552
+      498
     ],
     "logo": "/img/logos/tracks/barcelona-logo.png",
     "skuGroup": {
@@ -5258,23 +5014,24 @@
       "386": "Rallycross"
     },
     "skuSeries": [
-      451,
+      498,
+      530,
       299,
       476,
-      498,
+      451,
       551,
       552,
-      620,
-      496,
-      495,
-      535,
-      431,
-      456,
-      201,
       65,
+      165,
+      133,
       536,
       537,
-      460,
+      260,
+      484,
+      496,
+      495,
+      112,
+      584,
       325,
       461
     ]
@@ -5290,7 +5047,7 @@
     "price": 15.95,
     "sku": 10462,
     "series": [
-      620
+      530
     ],
     "logo": "/img/logos/tracks/barcelona-logo.png",
     "group": 345
@@ -5332,15 +5089,22 @@
     "price": 15.95,
     "sku": 10462,
     "series": [
+      299,
+      476,
+      451,
+      551,
+      552,
+      65,
+      165,
+      133,
+      536,
+      537,
+      260,
+      484,
       496,
       495,
-      535,
-      431,
-      456,
-      201,
-      65,
-      536,
-      537
+      112,
+      584
     ],
     "logo": "/img/logos/tracks/barcelona-logo.png",
     "group": 345
@@ -5356,8 +5120,6 @@
     "price": 12.95,
     "sku": 10468,
     "series": [
-      500,
-      501,
       315,
       292,
       291,
@@ -5365,8 +5127,6 @@
       311,
       327,
       516,
-      305,
-      515,
       310,
       306,
       517,
@@ -5393,12 +5153,10 @@
     "price": 0,
     "sku": 10469,
     "series": [
-      112,
-      584,
-      74,
+      443,
       541,
-      47,
-      167
+      201,
+      505
     ],
     "logo": "/img/logos/tracks/limerockpark-logo.png",
     "skuGroup": {
@@ -5409,21 +5167,19 @@
       "508": "School"
     },
     "skuSeries": [
-      112,
-      584,
-      74,
+      443,
       541,
-      47,
-      167,
-      139,
-      571,
-      493,
-      595,
+      201,
+      505,
+      444,
+      625,
       455,
       520,
-      164,
+      139,
+      571,
       562,
-      34
+      559,
+      493
     ]
   },
   "353": {
@@ -5437,13 +5193,16 @@
     "price": 0,
     "sku": 10469,
     "series": [
-      139,
-      571,
-      493,
-      595,
+      444,
+      625,
       455,
       520,
-      164
+      541,
+      139,
+      571,
+      562,
+      559,
+      493
     ],
     "logo": "/img/logos/tracks/limerockpark-logo.png",
     "group": 352
@@ -5458,10 +5217,6 @@
     "free": true,
     "price": 0,
     "sku": 10469,
-    "series": [
-      562,
-      541
-    ],
     "logo": "/img/logos/tracks/limerockpark-logo.png",
     "group": 352
   },
@@ -5475,9 +5230,6 @@
     "free": true,
     "price": 0,
     "sku": 10469,
-    "series": [
-      34
-    ],
     "logo": "/img/logos/tracks/limerockpark-logo.png",
     "group": 352
   },
@@ -5492,12 +5244,9 @@
     "price": 15.95,
     "sku": 10474,
     "series": [
-      132,
-      47,
-      62,
-      229,
-      207,
       471,
+      624,
+      524,
       53
     ],
     "logo": "/img/logos/tracks/texasmotorspeedway-logo.png",
@@ -5506,12 +5255,9 @@
       "364": "Legends Oval"
     },
     "skuSeries": [
-      132,
-      47,
-      62,
-      229,
-      207,
       471,
+      624,
+      524,
       53
     ]
   },
@@ -5527,8 +5273,7 @@
     "price": 12.95,
     "sku": 10475,
     "series": [
-      460,
-      461
+      325
     ],
     "logo": "/img/logos/tracks/lankebanenhellrx-logo.png",
     "skuGroup": {
@@ -5539,9 +5284,8 @@
       "363": "Road Long"
     },
     "skuSeries": [
-      460,
-      461,
-      325
+      325,
+      460
     ]
   },
   "359": {
@@ -5554,6 +5298,9 @@
     "free": false,
     "price": 12.95,
     "sku": 10475,
+    "series": [
+      460
+    ],
     "logo": "/img/logos/tracks/lankebanenhellrx-logo.png",
     "group": 358
   },
@@ -5567,9 +5314,6 @@
     "free": false,
     "price": 12.95,
     "sku": 10475,
-    "series": [
-      325
-    ],
     "logo": "/img/logos/tracks/lankebanenhellrx-logo.png",
     "group": 358
   },
@@ -5597,8 +5341,7 @@
     "price": 15.95,
     "sku": 10016,
     "series": [
-      132,
-      53
+      132
     ],
     "logo": "/img/logos/tracks/homestead-miamispeedway-logo.png",
     "group": 20
@@ -5640,12 +5383,9 @@
     "price": 15.95,
     "sku": 10055,
     "series": [
-      47,
-      62,
-      229,
-      207,
-      190,
-      524
+      32,
+      413,
+      638
     ],
     "logo": "/img/logos/tracks/bristolmotorspeedway-logo.png",
     "group": 101
@@ -5661,8 +5401,9 @@
     "price": 15.95,
     "sku": 10476,
     "series": [
-      413,
-      53
+      33,
+      440,
+      637
     ],
     "logo": "/img/logos/tracks/northwilkesborospeedway-logo.png",
     "skuGroup": {
@@ -5670,21 +5411,12 @@
       "562": "Oval"
     },
     "skuSeries": [
-      413,
-      53,
-      575,
-      574,
-      47,
-      229,
-      207,
       33,
       440,
-      102,
-      417,
-      32,
-      164,
-      58,
-      191
+      637,
+      593,
+      554,
+      190
     ]
   },
   "371": {
@@ -5698,9 +5430,13 @@
     "price": 15.95,
     "sku": 10480,
     "series": [
-      47,
+      429,
+      132,
+      165,
+      133,
       471,
-      164
+      164,
+      47
     ],
     "logo": "/img/logos/tracks/kentuckyspeedway-logo.png"
   },
@@ -5715,17 +5451,12 @@
     "price": 12.95,
     "sku": 10485,
     "series": [
-      500,
-      501,
-      291,
+      292,
+      466,
       327,
       516,
-      306,
-      517,
-      428,
-      518,
-      307,
-      458
+      305,
+      515
     ],
     "logo": "/img/logos/tracks/weedsportspeedway-logo.png"
   },
@@ -5740,13 +5471,12 @@
     "price": 15.95,
     "sku": 10486,
     "series": [
-      593,
-      575,
-      574,
-      62,
-      554,
+      33,
+      440,
       102,
-      417
+      417,
+      223,
+      416
     ],
     "logo": "/img/logos/tracks/nashvillefairgroundsspeedway-logo.png",
     "skuGroup": {
@@ -5754,13 +5484,12 @@
       "380": "Mini"
     },
     "skuSeries": [
-      593,
-      575,
-      574,
-      62,
-      554,
+      33,
+      440,
       102,
-      417
+      417,
+      223,
+      416
     ]
   },
   "380": {
@@ -5800,9 +5529,9 @@
     "price": 15.95,
     "sku": 10491,
     "series": [
-      464,
       588,
-      463
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/crandoninternationalraceway-logo.png",
     "skuGroup": {
@@ -5810,9 +5539,9 @@
       "383": "Short"
     },
     "skuSeries": [
-      464,
       588,
-      463
+      463,
+      464
     ]
   },
   "383": {
@@ -5826,9 +5555,9 @@
     "price": 15.95,
     "sku": 10491,
     "series": [
-      464,
       588,
-      463
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/crandoninternationalraceway-logo.png",
     "group": 382
@@ -5844,6 +5573,7 @@
     "price": 15.95,
     "sku": 10493,
     "series": [
+      429,
       471,
       116
     ],
@@ -5860,7 +5590,6 @@
     "price": 15.95,
     "sku": 10462,
     "series": [
-      460,
       325,
       461
     ],
@@ -5878,24 +5607,18 @@
     "price": 12.95,
     "sku": 10496,
     "series": [
-      500,
-      501,
       315,
       291,
       466,
       311,
       327,
       516,
-      310,
-      306,
-      517,
+      305,
+      515,
       576,
       442,
       428,
       518,
-      307,
-      458,
-      309,
       308,
       369
     ],
@@ -5925,18 +5648,25 @@
     "price": 15.95,
     "sku": 10498,
     "series": [
+      596,
+      591,
+      457,
+      419,
+      447,
+      539,
+      626,
+      542,
+      431,
+      456,
+      592,
+      65,
       496,
       495,
       619,
-      299,
-      476,
-      237,
-      228,
-      444,
-      596,
-      542,
-      260,
-      484
+      491,
+      502,
+      525,
+      572
     ],
     "logo": "/img/logos/tracks/hockenheimringbadenwurttemberg-logo.png",
     "skuGroup": {
@@ -5952,21 +5682,27 @@
       "431": "Porsche Experience Center - Handling"
     },
     "skuSeries": [
+      596,
+      591,
+      457,
+      419,
+      447,
+      539,
+      626,
+      542,
+      431,
+      456,
+      592,
+      65,
       496,
       495,
       619,
-      299,
-      476,
-      237,
-      228,
-      444,
-      596,
-      542,
-      260,
-      484,
-      620,
-      505,
-      201
+      491,
+      502,
+      525,
+      572,
+      634,
+      63
     ]
   },
   "391": {
@@ -5979,9 +5715,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10498,
-    "series": [
-      620
-    ],
     "logo": "/img/logos/tracks/hockenheimringbadenwurttemberg-logo.png",
     "group": 390
   },
@@ -5995,6 +5728,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10498,
+    "series": [
+      634
+    ],
     "logo": "/img/logos/tracks/hockenheimringbadenwurttemberg-logo.png",
     "group": 390
   },
@@ -6008,6 +5744,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10498,
+    "series": [
+      63
+    ],
     "logo": "/img/logos/tracks/hockenheimringbadenwurttemberg-logo.png",
     "group": 390
   },
@@ -6034,10 +5773,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10498,
-    "series": [
-      505,
-      201
-    ],
     "logo": "/img/logos/tracks/hockenheimringbadenwurttemberg-logo.png",
     "group": 390
   },
@@ -6052,9 +5787,9 @@
     "price": 15.95,
     "sku": 10499,
     "series": [
-      464,
       588,
-      463
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/barkriverinternationalraceway-logo.png"
   },
@@ -6099,18 +5834,9 @@
     "price": 15.95,
     "sku": 10501,
     "series": [
-      374,
-      616,
-      593,
       132,
-      165,
-      47,
-      133,
-      62,
-      229,
-      207,
-      167,
-      524
+      164,
+      47
     ],
     "logo": "/img/logos/tracks/nashvilless-logo.png"
   },
@@ -6125,25 +5851,28 @@
     "price": 15.95,
     "sku": 10506,
     "series": [
+      237,
+      228,
+      444,
+      596,
+      535,
+      542,
+      431,
+      456,
+      260,
+      484,
       496,
       495,
       579,
       619,
-      559,
-      557,
-      299,
-      476,
-      237,
-      228,
-      444,
-      535,
-      34,
-      498,
-      431,
-      456,
-      65,
-      260,
-      484
+      514,
+      353,
+      430,
+      503,
+      491,
+      502,
+      525,
+      492
     ],
     "logo": "/img/logos/tracks/redbullring-logo.png",
     "skuGroup": {
@@ -6152,26 +5881,28 @@
       "407": "North"
     },
     "skuSeries": [
+      237,
+      228,
+      444,
+      596,
+      535,
+      542,
+      431,
+      456,
+      260,
+      484,
       496,
       495,
       579,
       619,
-      559,
-      557,
-      299,
-      476,
-      237,
-      228,
-      444,
-      535,
-      34,
-      498,
-      431,
-      456,
-      65,
-      260,
-      484,
-      620
+      514,
+      353,
+      430,
+      503,
+      491,
+      502,
+      525,
+      492
     ]
   },
   "404": {
@@ -6184,9 +5915,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10506,
-    "series": [
-      620
-    ],
     "logo": "/img/logos/tracks/redbullring-logo.png",
     "group": 403
   },
@@ -6206,13 +5934,10 @@
       "483": "2023 Cup"
     },
     "skuSeries": [
-      374,
-      616,
-      399,
-      405,
-      592,
-      165,
-      133
+      58,
+      191,
+      562,
+      231
     ]
   },
   "407": {
@@ -6239,14 +5964,12 @@
     "price": 15.95,
     "sku": 10511,
     "series": [
-      496,
-      495,
-      596,
-      498,
       431,
       456,
-      260,
-      484
+      65,
+      496,
+      495,
+      519
     ],
     "logo": "/img/logos/tracks/hungaroring-logo.png"
   },
@@ -6261,13 +5984,11 @@
     "price": 15.95,
     "sku": 10512,
     "series": [
-      575,
-      574,
       33,
       440,
+      554,
       45,
       441,
-      32,
       223,
       416
     ],
@@ -6284,10 +6005,10 @@
     "price": 15.95,
     "sku": 10519,
     "series": [
-      374,
-      616,
-      471,
-      53
+      132,
+      165,
+      133,
+      471
     ],
     "logo": "/img/logos/tracks/phoenixraceway-logo.png",
     "skuGroup": {
@@ -6295,14 +6016,12 @@
       "419": "Oval w/open dogleg"
     },
     "skuSeries": [
-      374,
-      616,
+      132,
+      165,
+      133,
       471,
-      53,
-      47,
-      62,
-      229,
-      207
+      223,
+      416
     ]
   },
   "419": {
@@ -6316,10 +6035,8 @@
     "price": 15.95,
     "sku": 10519,
     "series": [
-      47,
-      62,
-      229,
-      207
+      223,
+      416
     ],
     "logo": "/img/logos/tracks/phoenixraceway-logo.png",
     "group": 418
@@ -6337,7 +6054,9 @@
     "price": 15.95,
     "sku": 10520,
     "series": [
-      521
+      626,
+      634,
+      620
     ],
     "logo": "/img/logos/tracks/knockhillracingcircuit-logo.png",
     "skuGroup": {
@@ -6349,9 +6068,11 @@
       "436": "Tri-Oval"
     },
     "skuSeries": [
-      521,
+      626,
+      634,
+      620,
       460,
-      325
+      461
     ]
   },
   "424": {
@@ -6405,7 +6126,7 @@
     "sku": 10520,
     "series": [
       460,
-      325
+      461
     ],
     "logo": "/img/logos/tracks/knockhillracingcircuit-logo.png",
     "group": 423
@@ -6473,7 +6194,8 @@
     "price": 15.95,
     "sku": 10060,
     "series": [
-      505
+      443,
+      541
     ],
     "logo": "/img/logos/tracks/watkinsgleninternational-logo.png",
     "skuGroup": {
@@ -6483,39 +6205,31 @@
       "435": "Classic Boot"
     },
     "skuSeries": [
-      505,
-      519,
+      443,
+      541,
       399,
       405,
-      47,
-      62,
-      229,
-      207,
-      524,
-      280,
+      514,
       530,
-      210,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
+      231,
       299,
       476,
+      432,
       237,
       228,
       444,
+      595,
+      535,
+      34,
+      165,
+      133,
+      505,
       591,
       457,
       419,
       447,
       539,
-      541,
-      579,
-      285,
-      595,
-      429
+      579
     ]
   },
   "433": {
@@ -6529,14 +6243,11 @@
     "price": 15.95,
     "sku": 10060,
     "series": [
-      519,
       399,
       405,
-      47,
-      62,
-      229,
-      207,
-      524
+      514,
+      530,
+      231
     ],
     "logo": "/img/logos/tracks/watkinsgleninternational-logo.png",
     "group": 432
@@ -6552,26 +6263,18 @@
     "price": 15.95,
     "sku": 10060,
     "series": [
-      280,
-      530,
-      210,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
       299,
       476,
+      432,
       237,
       228,
       444,
-      591,
-      457,
-      419,
-      447,
-      539,
-      541
+      595,
+      535,
+      34,
+      165,
+      133,
+      505
     ],
     "logo": "/img/logos/tracks/watkinsgleninternational-logo.png",
     "group": 432
@@ -6587,10 +6290,12 @@
     "price": 15.95,
     "sku": 10060,
     "series": [
-      579,
-      285,
-      595,
-      429
+      591,
+      457,
+      419,
+      447,
+      539,
+      579
     ],
     "logo": "/img/logos/tracks/watkinsgleninternational-logo.png",
     "group": 432
@@ -6631,21 +6336,21 @@
     "price": 12.95,
     "sku": 10528,
     "series": [
-      500,
-      501,
-      554,
       315,
       292,
-      291,
-      466,
+      311,
       327,
       516,
-      305,
-      515,
+      310,
       576,
       442,
+      428,
+      518,
       307,
-      458
+      458,
+      309,
+      308,
+      369
     ],
     "logo": "/img/logos/tracks/federatedautopartsraceway-logo.png"
   },
@@ -6661,17 +6366,14 @@
     "price": 0,
     "sku": 10529,
     "series": [
-      139,
-      571,
-      519,
       399,
       405,
       594,
-      455,
-      520,
-      443,
-      498,
-      540
+      625,
+      540,
+      139,
+      571,
+      559
     ],
     "logo": "/img/logos/tracks/wintonmotorraceway-logo.png",
     "skuGroup": {
@@ -6680,20 +6382,20 @@
       "582": "Rallycross"
     },
     "skuSeries": [
-      139,
-      571,
-      519,
       399,
       405,
       594,
+      625,
+      540,
+      139,
+      571,
+      559,
       455,
       520,
-      443,
-      498,
-      540,
       599,
       459,
       460,
+      325,
       461
     ]
   },
@@ -6707,6 +6409,10 @@
     "free": true,
     "price": 0,
     "sku": 10529,
+    "series": [
+      455,
+      520
+    ],
     "logo": "/img/logos/tracks/wintonmotorraceway-logo.png",
     "group": 439
   },
@@ -6720,6 +6426,12 @@
     "free": false,
     "price": 15.95,
     "sku": 10055,
+    "series": [
+      167,
+      311,
+      308,
+      369
+    ],
     "logo": "/img/logos/tracks/bristolmotorspeedway-logo.png",
     "group": 101
   },
@@ -6737,7 +6449,10 @@
       399,
       405,
       594,
-      540
+      540,
+      557,
+      63,
+      493
     ],
     "logo": "/img/logos/tracks/sandowninternationalmotorraceway-logo.png"
   },
@@ -6752,19 +6467,11 @@
     "price": 15.95,
     "sku": 10537,
     "series": [
-      496,
-      495,
-      231,
-      299,
-      476,
       594,
       540,
-      551,
-      552,
-      536,
-      537,
-      260,
-      484
+      496,
+      495,
+      74
     ],
     "logo": "/img/logos/tracks/fujiinternationalspeedway-logo.png",
     "skuGroup": {
@@ -6772,26 +6479,12 @@
       "445": "No Chicane"
     },
     "skuSeries": [
-      496,
-      495,
-      231,
-      299,
-      476,
       594,
       540,
-      551,
-      552,
-      536,
-      537,
-      260,
-      484,
-      505,
-      535,
-      331,
-      591,
-      457,
-      447,
-      539
+      496,
+      495,
+      74,
+      201
     ]
   },
   "445": {
@@ -6805,13 +6498,7 @@
     "price": 15.95,
     "sku": 10537,
     "series": [
-      505,
-      535,
-      331,
-      591,
-      457,
-      447,
-      539
+      201
     ],
     "logo": "/img/logos/tracks/fujiinternationalspeedway-logo.png",
     "group": 444
@@ -6827,15 +6514,11 @@
     "price": 12.95,
     "sku": 10538,
     "series": [
-      500,
-      501,
-      311,
-      310,
+      466,
       306,
       517,
-      309,
-      308,
-      369
+      307,
+      458
     ],
     "logo": "/img/logos/tracks/portroyalspeedway-logo.png"
   },
@@ -6850,12 +6533,8 @@
     "price": 15.95,
     "sku": 10039,
     "series": [
-      132,
-      47,
-      62,
-      229,
-      207,
       116,
+      164,
       103,
       58,
       191
@@ -6874,12 +6553,7 @@
     "price": 15.95,
     "sku": 10107,
     "series": [
-      374,
-      616,
-      63,
-      237,
-      228,
-      444
+      74
     ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "group": 133
@@ -6895,22 +6569,19 @@
     "price": 0,
     "sku": 10540,
     "series": [
-      620,
+      625,
+      626,
+      455,
+      520,
+      542,
+      551,
+      552,
+      554,
       619,
       139,
       571,
-      514,
-      519,
-      557,
-      430,
-      503,
-      285,
-      493,
-      455,
-      520,
-      521,
-      542,
-      592
+      559,
+      210
     ],
     "logo": "/img/logos/tracks/motorsportarenaoschersleben-logo.png",
     "skuGroup": {
@@ -6920,23 +6591,19 @@
       "456": "C Course"
     },
     "skuSeries": [
-      620,
+      625,
+      626,
+      455,
+      520,
+      542,
+      551,
+      552,
+      554,
       619,
       139,
       571,
-      514,
-      519,
-      557,
-      430,
-      503,
-      285,
-      493,
-      455,
-      520,
-      521,
-      542,
-      592,
-      353
+      559,
+      210
     ]
   },
   "451": {
@@ -6950,15 +6617,18 @@
     "price": 0,
     "sku": 10541,
     "series": [
-      519,
-      557,
-      493,
-      596,
+      625,
       455,
       520,
-      521,
-      34,
-      498
+      498,
+      592,
+      562,
+      519,
+      620,
+      530,
+      557,
+      353,
+      231
     ],
     "logo": "/img/logos/tracks/rudskogenmotorsenter-logo.png"
   },
@@ -6974,10 +6644,11 @@
     "price": 12.95,
     "sku": 10542,
     "series": [
-      500,
-      501,
-      554,
-      291,
+      292,
+      466,
+      311,
+      327,
+      516,
       305,
       515,
       310,
@@ -6997,10 +6668,11 @@
       "581": "Dirt Road"
     },
     "skuSeries": [
-      500,
-      501,
-      554,
-      291,
+      292,
+      466,
+      311,
+      327,
+      516,
       305,
       515,
       310,
@@ -7013,9 +6685,9 @@
       309,
       308,
       369,
-      464,
       588,
-      463
+      463,
+      464
     ]
   },
   "453": {
@@ -7029,8 +6701,7 @@
     "price": 15.95,
     "sku": 10107,
     "series": [
-      374,
-      132
+      53
     ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "group": 133
@@ -7058,9 +6729,6 @@
     "free": true,
     "price": 0,
     "sku": 10540,
-    "series": [
-      353
-    ],
     "logo": "/img/logos/tracks/motorsportarenaoschersleben-logo.png",
     "group": 449
   },
@@ -7088,10 +6756,8 @@
     "price": 12.95,
     "sku": 10546,
     "series": [
-      500,
-      501,
-      292,
-      311
+      305,
+      515
     ],
     "logo": "/img/logos/tracks/lincolnspeedway-logo.png"
   },
@@ -7106,10 +6772,10 @@
     "price": 15.95,
     "sku": 10547,
     "series": [
+      299,
+      476,
       496,
-      495,
-      557,
-      596
+      495
     ],
     "logo": "/img/logos/tracks/circuitdeneversmagnycours-logo.png"
   },
@@ -7124,38 +6790,20 @@
     "price": 0,
     "sku": 10031,
     "series": [
-      112,
-      584,
-      530,
-      505,
-      559,
-      557,
-      353,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
-      493,
-      231,
-      299,
-      476,
       432,
-      237,
-      228,
-      444,
       595,
-      591,
-      457,
-      419,
-      447,
-      539,
-      541,
-      165,
-      133,
-      260,
-      484
+      431,
+      456,
+      551,
+      552,
+      65,
+      514,
+      519,
+      584,
+      505,
+      503,
+      74,
+      285
     ],
     "logo": "/img/logos/tracks/virginiainternationalraceway-logo.png",
     "skuGroup": {
@@ -7166,44 +6814,33 @@
       "469": "Patriot Course"
     },
     "skuSeries": [
-      112,
-      584,
-      530,
-      505,
-      559,
-      557,
-      353,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
-      493,
-      231,
-      299,
-      476,
       432,
-      237,
-      228,
-      444,
       595,
-      591,
-      457,
-      419,
-      447,
-      539,
-      541,
-      165,
-      133,
-      260,
-      484,
-      139,
-      571,
+      431,
+      456,
+      551,
+      552,
+      65,
       514,
       519,
+      584,
+      505,
+      503,
+      74,
+      285,
+      521,
+      112,
+      625,
       455,
-      520
+      520,
+      443,
+      34,
+      541,
+      139,
+      571,
+      559,
+      430,
+      562
     ]
   },
   "466": {
@@ -7216,6 +6853,10 @@
     "free": true,
     "price": 0,
     "sku": 10031,
+    "series": [
+      521,
+      112
+    ],
     "logo": "/img/logos/tracks/virginiainternationalraceway-logo.png",
     "group": 465
   },
@@ -7230,12 +6871,16 @@
     "price": 0,
     "sku": 10031,
     "series": [
+      625,
+      455,
+      520,
+      443,
+      34,
+      541,
       139,
       571,
-      514,
-      519,
-      455,
-      520
+      559,
+      430
     ],
     "logo": "/img/logos/tracks/virginiainternationalraceway-logo.png",
     "group": 465
@@ -7263,6 +6908,9 @@
     "free": true,
     "price": 0,
     "sku": 10031,
+    "series": [
+      562
+    ],
     "logo": "/img/logos/tracks/virginiainternationalraceway-logo.png",
     "group": 465
   },
@@ -7292,6 +6940,9 @@
     "free": true,
     "price": 0,
     "sku": 10015,
+    "series": [
+      462
+    ],
     "logo": "/img/logos/tracks/daytonainternationalspeedway-logo.png",
     "group": 293
   },
@@ -7322,8 +6973,7 @@
     "price": 15.95,
     "sku": 10551,
     "series": [
-      596,
-      542
+      493
     ],
     "logo": "/img/logos/tracks/circuitodejerezangelnieto-logo.png",
     "skuGroup": {
@@ -7331,8 +6981,7 @@
       "474": "Moto"
     },
     "skuSeries": [
-      596,
-      542
+      493
     ]
   },
   "474": {
@@ -7359,10 +7008,10 @@
     "price": 15.95,
     "sku": 10556,
     "series": [
+      542,
       496,
       495,
-      559,
-      596
+      557
     ],
     "logo": "/img/logos/tracks/motorlandaragon-logo.png",
     "skuGroup": {
@@ -7375,10 +7024,16 @@
       "482": "Touring Car"
     },
     "skuSeries": [
+      542,
       496,
       495,
-      559,
-      596
+      557,
+      331,
+      591,
+      457,
+      447,
+      539,
+      201
     ]
   },
   "476": {
@@ -7443,6 +7098,14 @@
     "free": false,
     "price": 15.95,
     "sku": 10556,
+    "series": [
+      331,
+      591,
+      457,
+      447,
+      539,
+      201
+    ],
     "logo": "/img/logos/tracks/motorlandaragon-logo.png",
     "group": 475
   },
@@ -7456,12 +7119,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10557,
-    "series": [
-      210,
-      74,
-      285,
-      413
-    ],
     "logo": "/img/logos/tracks/willowspringsraceway-logo.png"
   },
   "482": {
@@ -7488,13 +7145,10 @@
     "price": 15.95,
     "sku": 10508,
     "series": [
-      374,
-      616,
-      399,
-      405,
-      592,
-      165,
-      133
+      58,
+      191,
+      562,
+      231
     ],
     "logo": "/img/logos/tracks/chicagostreetcourse-logo.png",
     "group": 405
@@ -7510,19 +7164,19 @@
     "price": 15.95,
     "sku": 10198,
     "series": [
+      626,
+      551,
+      552,
+      536,
+      537,
+      260,
+      484,
       496,
       495,
       579,
       619,
-      559,
-      557,
-      596,
-      498,
-      431,
-      456,
-      65,
-      260,
-      484
+      430,
+      503
     ],
     "logo": "/img/logos/tracks/circuitparkzandvoort-logo.png",
     "group": 147
@@ -7550,9 +7204,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10198,
-    "series": [
-      514
-    ],
     "logo": "/img/logos/tracks/circuitparkzandvoort-logo.png",
     "group": 147
   },
@@ -7580,16 +7231,17 @@
     "price": 0,
     "sku": 10561,
     "series": [
-      139,
-      571,
-      562,
-      63,
-      493,
+      625,
       455,
       520,
-      521,
-      542,
-      201
+      34,
+      139,
+      571,
+      620,
+      559,
+      353,
+      210,
+      231
     ],
     "logo": "/img/logos/tracks/circuitdeledenon-logo.png"
   },
@@ -7605,12 +7257,6 @@
     "price": 12.95,
     "sku": 10562,
     "series": [
-      593,
-      575,
-      574,
-      33,
-      440,
-      167,
       190
     ],
     "logo": "/img/logos/tracks/kerncountyracewaypark-logo.png",
@@ -7621,19 +7267,12 @@
       "497": "Dirt Mini Oval"
     },
     "skuSeries": [
-      593,
-      575,
-      574,
-      33,
-      440,
-      167,
       190,
-      500,
-      501,
-      292,
       553,
-      327,
-      516
+      305,
+      515,
+      310,
+      309
     ]
   },
   "494": {
@@ -7647,12 +7286,11 @@
     "price": 12.95,
     "sku": 10562,
     "series": [
-      500,
-      501,
-      292,
       553,
-      327,
-      516
+      305,
+      515,
+      310,
+      309
     ],
     "logo": "/img/logos/tracks/kerncountyracewaypark-logo.png",
     "group": 493
@@ -7694,21 +7332,19 @@
     "price": 15.95,
     "sku": 10568,
     "series": [
+      591,
+      457,
+      419,
+      447,
+      539,
+      429,
       451,
+      536,
+      537,
       496,
       495,
-      491,
-      502,
-      525,
-      572,
-      596,
-      542,
-      431,
-      456,
-      201,
-      65,
-      536,
-      537
+      353,
+      74
     ],
     "logo": "/img/logos/tracks/mugello-logo.png",
     "skuGroup": {
@@ -7716,22 +7352,21 @@
       "499": "Short"
     },
     "skuSeries": [
+      591,
+      457,
+      419,
+      447,
+      539,
+      429,
       451,
-      496,
-      495,
-      491,
-      502,
-      525,
-      572,
-      596,
-      542,
-      431,
-      456,
-      201,
-      65,
       536,
       537,
-      63
+      496,
+      495,
+      353,
+      74,
+      112,
+      584
     ]
   },
   "499": {
@@ -7745,7 +7380,8 @@
     "price": 15.95,
     "sku": 10568,
     "series": [
-      63
+      112,
+      584
     ],
     "logo": "/img/logos/tracks/mugello-logo.png",
     "group": 498
@@ -7762,14 +7398,10 @@
     "price": 12.95,
     "sku": 10569,
     "series": [
-      575,
-      574,
-      33,
-      440,
+      167,
       190,
-      32,
-      223,
-      416,
+      102,
+      417,
       131
     ],
     "logo": "/img/logos/tracks/slinger-logo.png",
@@ -7778,14 +7410,10 @@
       "506": "Figure 8"
     },
     "skuSeries": [
-      575,
-      574,
-      33,
-      440,
+      167,
       190,
-      32,
-      223,
-      416,
+      102,
+      417,
       131
     ]
   },
@@ -7800,8 +7428,9 @@
     "price": 15.95,
     "sku": 10570,
     "series": [
-      63,
-      596
+      596,
+      498,
+      201
     ],
     "logo": "/img/logos/tracks/misano-logo.png",
     "skuGroup": {
@@ -7812,9 +7441,9 @@
       "505": "Truck"
     },
     "skuSeries": [
-      63,
       596,
-      562
+      498,
+      201
     ]
   },
   "502": {
@@ -7866,9 +7495,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10570,
-    "series": [
-      562
-    ],
     "logo": "/img/logos/tracks/misano-logo.png",
     "group": 501
   },
@@ -7909,17 +7535,17 @@
     "price": 15.95,
     "sku": 10574,
     "series": [
+      432,
+      429,
+      551,
+      552,
       496,
       495,
       579,
-      353,
-      432,
-      596,
-      542,
-      431,
-      456,
-      536,
-      537
+      505,
+      74,
+      285,
+      231
     ],
     "logo": "/img/logos/tracks/algarve-logo.png",
     "skuGroup": {
@@ -7929,17 +7555,18 @@
       "512": "Moto - Chicanes"
     },
     "skuSeries": [
+      432,
+      429,
+      551,
+      552,
       496,
       495,
       579,
-      353,
-      432,
-      596,
-      542,
-      431,
-      456,
-      536,
-      537
+      505,
+      74,
+      285,
+      231,
+      63
     ]
   },
   "510": {
@@ -7965,6 +7592,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10574,
+    "series": [
+      63
+    ],
     "logo": "/img/logos/tracks/algarve-logo.png",
     "group": 509
   },
@@ -8024,9 +7654,15 @@
     "price": 0,
     "sku": 10577,
     "series": [
+      521,
+      34,
       139,
       571,
-      493
+      530,
+      559,
+      353,
+      63,
+      74
     ],
     "logo": "/img/logos/tracks/navarra-logo.png",
     "skuGroup": {
@@ -8035,12 +7671,23 @@
       "517": "Speed Circuit - Short"
     },
     "skuSeries": [
+      521,
+      34,
       139,
       571,
-      493,
+      530,
+      559,
+      353,
+      63,
+      74,
+      625,
       455,
       520,
-      562
+      443,
+      542,
+      429,
+      562,
+      285
     ]
   },
   "516": {
@@ -8054,8 +7701,14 @@
     "price": 0,
     "sku": 10577,
     "series": [
+      625,
       455,
-      520
+      520,
+      443,
+      542,
+      429,
+      562,
+      285
     ],
     "logo": "/img/logos/tracks/navarra-logo.png",
     "group": 515
@@ -8070,9 +7723,6 @@
     "free": true,
     "price": 0,
     "sku": 10577,
-    "series": [
-      562
-    ],
     "logo": "/img/logos/tracks/navarra-logo.png",
     "group": 515
   },
@@ -8088,12 +7738,7 @@
     "price": 12.95,
     "sku": 10578,
     "series": [
-      575,
-      574,
-      45,
-      441,
-      102,
-      417,
+      190,
       131
     ],
     "logo": "/img/logos/tracks/oswego-logo.png",
@@ -8103,20 +7748,16 @@
       "520": "Dirt"
     },
     "skuSeries": [
-      575,
-      574,
-      45,
-      441,
-      102,
-      417,
+      190,
       131,
-      500,
-      501,
-      466,
-      306,
-      517,
+      32,
+      167,
+      576,
+      442,
       428,
-      518
+      518,
+      307,
+      458
     ]
   },
   "519": {
@@ -8129,6 +7770,9 @@
     "free": false,
     "price": 12.95,
     "sku": 10578,
+    "series": [
+      32
+    ],
     "logo": "/img/logos/tracks/oswego-logo.png",
     "group": 518
   },
@@ -8143,13 +7787,13 @@
     "price": 12.95,
     "sku": 10578,
     "series": [
-      500,
-      501,
-      466,
-      306,
-      517,
+      167,
+      576,
+      442,
       428,
-      518
+      518,
+      307,
+      458
     ],
     "logo": "/img/logos/tracks/oswego-logo.png",
     "group": 518
@@ -8165,8 +7809,9 @@
     "price": 15.95,
     "sku": 10579,
     "series": [
+      542,
       619,
-      201
+      285
     ],
     "logo": "/img/logos/tracks/sachsenring-logo.png"
   },
@@ -8180,15 +7825,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10107,
-    "series": [
-      62,
-      229,
-      207,
-      167,
-      103,
-      58,
-      191
-    ],
     "logo": "/img/logos/tracks/indianapolismotorspeedway-logo.png",
     "group": 133
   },
@@ -8203,39 +7839,34 @@
     "price": 15.95,
     "sku": 10228,
     "series": [
-      620,
-      451,
-      496,
-      495,
-      619,
-      472,
-      514,
-      519,
-      530,
-      559,
-      557,
-      210,
-      299,
-      476,
       237,
       228,
       444,
-      535,
+      596,
       331,
       591,
       457,
       447,
       539,
-      498,
-      429,
-      431,
-      456,
-      551,
-      552,
+      626,
+      634,
+      521,
+      34,
+      451,
+      592,
+      65,
+      165,
+      133,
       536,
       537,
       260,
-      484
+      484,
+      496,
+      495,
+      619,
+      472,
+      514,
+      210
     ],
     "logo": "/img/logos/tracks/circuitdespafrancorchamps-logo.png",
     "group": 163
@@ -8267,8 +7898,6 @@
     "price": 15.95,
     "sku": 10228,
     "series": [
-      112,
-      584,
       432
     ],
     "logo": "/img/logos/tracks/circuitdespafrancorchamps-logo.png",
@@ -8284,6 +7913,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10228,
+    "series": [
+      551,
+      552
+    ],
     "logo": "/img/logos/tracks/circuitdespafrancorchamps-logo.png",
     "group": 163
   },
@@ -8297,6 +7930,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10588,
+    "series": [
+      557,
+      493
+    ],
     "logo": "/img/logos/tracks/cadwell-logo.png",
     "skuGroup": {
       "527": "Full",
@@ -8304,7 +7941,10 @@
       "529": "Moto",
       "530": "Woodlands"
     },
-    "skuSeries": []
+    "skuSeries": [
+      557,
+      493
+    ]
   },
   "528": {
     "id": 528,
@@ -8356,16 +7996,11 @@
     "price": 12.95,
     "sku": 10593,
     "series": [
-      500,
-      501,
-      466,
-      311,
-      428,
-      518,
-      307,
-      458,
-      308,
-      369
+      291,
+      327,
+      516,
+      306,
+      517
     ],
     "logo": "/img/logos/tracks/husetsspeedway-logo.png"
   },
@@ -8380,7 +8015,8 @@
     "price": 15.95,
     "sku": 10594,
     "series": [
-      542
+      74,
+      285
     ],
     "logo": "/img/logos/tracks/thruxtoncircuit-logo.png"
   },
@@ -8403,12 +8039,13 @@
       "539": "Grand Prix"
     },
     "skuSeries": [
+      634,
       496,
       495,
-      559,
-      299,
-      476,
-      541
+      491,
+      502,
+      525,
+      572
     ]
   },
   "534": {
@@ -8448,14 +8085,7 @@
     "price": 15.95,
     "sku": 10597,
     "series": [
-      374,
-      616,
-      443,
-      592,
-      165,
-      133,
-      62,
-      103
+      592
     ],
     "logo": "/img/logos/tracks/portland-logo.png",
     "skuGroup": {
@@ -8463,16 +8093,7 @@
       "537": "No Chicane"
     },
     "skuSeries": [
-      374,
-      616,
-      443,
-      592,
-      165,
-      133,
-      62,
-      103,
-      285,
-      429
+      592
     ]
   },
   "537": {
@@ -8485,10 +8106,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10597,
-    "series": [
-      285,
-      429
-    ],
     "logo": "/img/logos/tracks/portland-logo.png",
     "group": 536
   },
@@ -8516,12 +8133,13 @@
     "price": 15.95,
     "sku": 10596,
     "series": [
+      634,
       496,
       495,
-      559,
-      299,
-      476,
-      541
+      491,
+      502,
+      525,
+      572
     ],
     "logo": "/img/logos/tracks/miami-logo.png",
     "group": 533
@@ -8551,10 +8169,10 @@
     },
     "skuSeries": [
       594,
-      491,
-      502,
-      525,
-      572,
+      399,
+      405,
+      299,
+      476,
       540
     ]
   },
@@ -8569,10 +8187,11 @@
     "price": 15.95,
     "sku": 10604,
     "series": [
-      491,
-      502,
-      525,
-      572
+      399,
+      405,
+      299,
+      476,
+      540
     ],
     "logo": "/img/logos/tracks/thebendmotorsportpark-logo.png",
     "group": 540
@@ -8600,9 +8219,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10604,
-    "series": [
-      540
-    ],
     "logo": "/img/logos/tracks/thebendmotorsportpark-logo.png",
     "group": 540
   },
@@ -8647,7 +8263,7 @@
   },
   "550": {
     "id": 550,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Legends Road Course 2025",
     "categories": [
       "road",
@@ -8671,28 +8287,32 @@
       "587": "Dirt Road"
     },
     "skuSeries": [
+      521,
       562,
-      34,
+      432,
+      190,
+      514,
       139,
       571,
-      493,
-      443,
-      592,
       112,
       584,
-      505,
+      559,
+      493,
+      443,
       353,
-      47,
-      62,
-      229,
-      207,
+      63,
+      563,
       471,
       259,
       116,
       564,
       182,
-      167,
+      413,
+      638,
+      637,
       483,
+      45,
+      441,
       32,
       599,
       459,
@@ -8704,7 +8324,7 @@
   },
   "551": {
     "id": 551,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Infield Road Course Long",
     "categories": [
       "road"
@@ -8712,12 +8332,15 @@
     "free": true,
     "price": 0,
     "sku": 10013,
+    "series": [
+      521
+    ],
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
     "group": 550
   },
   "552": {
     "id": 552,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Infield Road Course",
     "categories": [
       "road"
@@ -8733,7 +8356,7 @@
   },
   "553": {
     "id": 553,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Roval 2019",
     "categories": [
       "road"
@@ -8742,14 +8365,16 @@
     "price": 0,
     "sku": 10013,
     "series": [
-      34
+      432,
+      190,
+      514
     ],
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
     "group": 550
   },
   "554": {
     "id": 554,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Roval 2025",
     "categories": [
       "road"
@@ -8760,16 +8385,17 @@
     "series": [
       139,
       571,
-      493,
-      443,
-      592
+      112,
+      584,
+      559,
+      493
     ],
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
     "group": 550
   },
   "555": {
     "id": 555,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Roval No Chicanes",
     "categories": [
       "road"
@@ -8778,17 +8404,16 @@
     "price": 0,
     "sku": 10013,
     "series": [
-      112,
-      584,
-      505,
-      353
+      443,
+      353,
+      63
     ],
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
     "group": 550
   },
   "556": {
     "id": 556,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Oval",
     "categories": [
       "oval"
@@ -8797,16 +8422,16 @@
     "price": 0,
     "sku": 10013,
     "series": [
-      47,
-      62,
-      229,
-      207,
+      563,
       471,
       259,
       116,
       564,
       182,
-      167
+      190,
+      413,
+      638,
+      637
     ],
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
     "group": 550
@@ -8822,7 +8447,11 @@
     "price": 0,
     "sku": 10013,
     "series": [
+      443,
+      563,
       483,
+      45,
+      441,
       32
     ],
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
@@ -8830,7 +8459,7 @@
   },
   "558": {
     "id": 558,
-    "name": "Charlotte Motor Speedway ",
+    "name": "Charlotte Motor Speedway",
     "config": "Rallyx",
     "categories": [
       "dirt_road"
@@ -8859,13 +8488,6 @@
     "price": 15.95,
     "sku": 10283,
     "series": [
-      47,
-      62,
-      229,
-      207,
-      167,
-      103,
-      131,
       58,
       191
     ],
@@ -8883,14 +8505,15 @@
     "price": 12.95,
     "sku": 10376,
     "series": [
-      374,
-      616,
-      47,
-      62,
-      229,
-      207,
+      563,
+      593,
+      132,
+      165,
+      133,
       471,
-      413
+      624,
+      524,
+      53
     ],
     "logo": "/img/logos/tracks/worldwidetechnologyraceway-logo.png",
     "group": 238
@@ -8906,21 +8529,10 @@
     "price": 15.95,
     "sku": 10024,
     "series": [
+      563,
       593,
-      47,
-      62,
-      229,
-      207,
-      33,
-      440,
-      102,
-      417,
-      164,
-      524,
-      413,
-      103,
-      58,
-      191
+      132,
+      637
     ],
     "logo": "/img/logos/tracks/richmondraceway-logo.png"
   },
@@ -8935,19 +8547,9 @@
     "price": 15.95,
     "sku": 10476,
     "series": [
-      575,
-      574,
-      47,
-      229,
-      207,
-      33,
-      440,
-      102,
-      417,
-      32,
-      164,
-      58,
-      191
+      593,
+      554,
+      190
     ],
     "logo": "/img/logos/tracks/northwilkesborospeedway-logo.png",
     "group": 366
@@ -9001,6 +8603,10 @@
     "free": false,
     "price": 15.95,
     "sku": 10027,
+    "series": [
+      595,
+      74
+    ],
     "logo": "/img/logos/tracks/sonomaraceway-logo.png",
     "group": 312
   },
@@ -9014,16 +8620,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10027,
-    "series": [
-      62,
-      229,
-      207,
-      554,
-      32,
-      103,
-      58,
-      191
-    ],
     "logo": "/img/logos/tracks/sonomaraceway-logo.png",
     "group": 312
   },
@@ -9037,9 +8633,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10027,
-    "series": [
-      32
-    ],
     "logo": "/img/logos/tracks/sonomaraceway-logo.png",
     "group": 312
   },
@@ -9066,9 +8659,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10027,
-    "series": [
-      595
-    ],
     "logo": "/img/logos/tracks/sonomaraceway-logo.png",
     "group": 312
   },
@@ -9099,8 +8689,9 @@
     "series": [
       496,
       495,
-      210,
-      541
+      112,
+      584,
+      493
     ],
     "logo": "/img/logos/tracks/mexicocity-logo.png",
     "skuGroup": {
@@ -9115,14 +8706,16 @@
     "skuSeries": [
       496,
       495,
-      210,
-      541,
+      112,
+      584,
+      493,
       579,
-      536,
-      537,
-      521,
-      563,
-      429
+      530,
+      285,
+      353,
+      593,
+      102,
+      417
     ]
   },
   "573": {
@@ -9137,8 +8730,8 @@
     "sku": 10609,
     "series": [
       579,
-      536,
-      537
+      530,
+      285
     ],
     "logo": "/img/logos/tracks/mexicocity-logo.png",
     "group": 572
@@ -9153,9 +8746,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10609,
-    "series": [
-      521
-    ],
     "logo": "/img/logos/tracks/mexicocity-logo.png",
     "group": 572
   },
@@ -9169,6 +8759,9 @@
     "free": false,
     "price": 15.95,
     "sku": 10609,
+    "series": [
+      353
+    ],
     "logo": "/img/logos/tracks/mexicocity-logo.png",
     "group": 572
   },
@@ -9196,7 +8789,9 @@
     "price": 15.95,
     "sku": 10609,
     "series": [
-      563
+      593,
+      102,
+      417
     ],
     "logo": "/img/logos/tracks/mexicocity-logo.png",
     "group": 572
@@ -9211,9 +8806,6 @@
     "free": false,
     "price": 15.95,
     "sku": 10609,
-    "series": [
-      429
-    ],
     "logo": "/img/logos/tracks/mexicocity-logo.png",
     "group": 572
   },
@@ -9228,10 +8820,9 @@
     "price": 15.95,
     "sku": 10361,
     "series": [
-      47,
-      62,
-      229,
-      207
+      103,
+      58,
+      191
     ],
     "logo": "/img/logos/tracks/circuitoftheamericas-logo.png",
     "group": 229
@@ -9247,22 +8838,15 @@
     "price": 15.95,
     "sku": 10612,
     "series": [
-      579,
-      559,
-      353,
       399,
       405,
-      237,
-      228,
-      444,
       594,
-      521,
-      34,
       540,
-      431,
-      456,
-      551,
-      552
+      579,
+      620,
+      530,
+      430,
+      503
     ],
     "logo": "/img/logos/tracks/adelaidestreetcircuit-logo.png"
   },
@@ -9277,9 +8861,9 @@
     "price": 12.95,
     "sku": 10542,
     "series": [
-      464,
       588,
-      463
+      463,
+      464
     ],
     "logo": "/img/logos/tracks/lucasoilspeedway-logo.png",
     "group": 452
@@ -9298,6 +8882,7 @@
       599,
       459,
       460,
+      325,
       461
     ],
     "logo": "/img/logos/tracks/wintonmotorraceway-logo.png",
@@ -9314,10 +8899,11 @@
     "price": 15.95,
     "sku": 10328,
     "series": [
-      593,
-      47,
-      62,
-      53
+      164,
+      413,
+      58,
+      191,
+      47
     ],
     "logo": "/img/logos/tracks/rockinghamspeedway-logo.png",
     "group": 203
@@ -9333,22 +8919,21 @@
     "price": 15.95,
     "sku": 10613,
     "series": [
-      374,
-      616,
-      514,
-      559,
-      430,
-      503,
-      491,
-      502,
-      525,
-      492,
-      285,
+      399,
+      405,
       237,
       228,
       444,
-      201,
-      65
+      595,
+      443,
+      541,
+      431,
+      456,
+      592,
+      165,
+      133,
+      164,
+      231
     ],
     "logo": "/img/logos/tracks/stpetersburg-logo.png"
   },
@@ -9363,19 +8948,7 @@
     "price": 15.95,
     "sku": 10012,
     "series": [
-      374,
-      616,
-      74,
-      595,
-      498,
-      429,
-      431,
-      456,
-      551,
-      552,
-      65,
-      536,
-      537
+      541
     ],
     "logo": "/img/logos/tracks/barbermotorsportspark-logo.png"
   },
@@ -9390,18 +8963,14 @@
     "price": 15.95,
     "sku": 10018,
     "series": [
-      374,
-      616,
-      514,
-      530,
-      353,
-      231,
+      299,
+      476,
       595,
-      443,
-      541,
+      535,
+      551,
+      552,
       592,
-      165,
-      133
+      210
     ],
     "logo": "/img/logos/tracks/weathertechracewaylagunaseca-logo.png"
   },
@@ -9421,6 +8990,46 @@
     "logo": "/img/logos/tracks/charlottemotorspeedway-logo.png",
     "group": 550
   },
+  "588": {
+    "id": 588,
+    "name": "Mid-Ohio Sports Car Course",
+    "config": "Full Course",
+    "categories": [
+      "road",
+      "oval"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10212,
+    "series": [
+      595,
+      541,
+      592,
+      201,
+      165,
+      133,
+      620,
+      210
+    ],
+    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
+    "skuGroup": {
+      "588": "Full Course",
+      "590": "Chicane",
+      "591": "Short",
+      "592": "Oval",
+      "593": "Alt Oval"
+    },
+    "skuSeries": [
+      595,
+      541,
+      592,
+      201,
+      165,
+      133,
+      620,
+      210
+    ]
+  },
   "589": {
     "id": 589,
     "name": "Qualcomm Circuit (Naval Base Coronado)",
@@ -9432,21 +9041,521 @@
     "price": 15.95,
     "sku": 10616,
     "series": [
-      112,
-      584,
-      557,
-      231,
-      595,
-      541,
-      47,
-      62,
-      229,
-      207,
-      164,
-      103,
-      58,
-      191
+      201
     ],
     "logo": "/img/logos/tracks/coronado-logo.png"
+  },
+  "590": {
+    "id": 590,
+    "name": "Mid-Ohio Sports Car Course",
+    "config": "Chicane",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10212,
+    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
+    "group": 588
+  },
+  "591": {
+    "id": 591,
+    "name": "Mid-Ohio Sports Car Course",
+    "config": "Short",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10212,
+    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
+    "group": 588
+  },
+  "592": {
+    "id": 592,
+    "name": "Mid-Ohio Sports Car Course",
+    "config": "Oval",
+    "categories": [
+      "oval"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10212,
+    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
+    "group": 588
+  },
+  "593": {
+    "id": 593,
+    "name": "Mid-Ohio Sports Car Course",
+    "config": "Alt Oval",
+    "categories": [
+      "oval"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10212,
+    "logo": "/img/logos/tracks/midohiosportscarcourse-logo.png",
+    "group": 588
+  },
+  "594": {
+    "id": 594,
+    "name": "The Milwaukee Mile",
+    "config": "Oval",
+    "categories": [
+      "oval",
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10041,
+    "series": [
+      593,
+      554,
+      190,
+      223,
+      416,
+      103,
+      53,
+      131,
+      58,
+      191,
+      62
+    ],
+    "logo": "/img/logos/tracks/themilwaukeemile-logo.png",
+    "skuGroup": {
+      "594": "Oval",
+      "595": "Road"
+    },
+    "skuSeries": [
+      593,
+      554,
+      190,
+      223,
+      416,
+      103,
+      53,
+      131,
+      58,
+      191,
+      62,
+      592
+    ]
+  },
+  "595": {
+    "id": 595,
+    "name": "The Milwaukee Mile",
+    "config": "Road",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10041,
+    "series": [
+      592,
+      554
+    ],
+    "logo": "/img/logos/tracks/themilwaukeemile-logo.png",
+    "group": 594
+  },
+  "596": {
+    "id": 596,
+    "name": "Road America",
+    "config": "Full Course",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10025,
+    "series": [
+      399,
+      405,
+      432,
+      237,
+      228,
+      444,
+      595,
+      535,
+      591,
+      457,
+      419,
+      447,
+      539,
+      498,
+      541,
+      551,
+      552,
+      592,
+      65,
+      165,
+      133,
+      536,
+      537,
+      624,
+      524,
+      103,
+      496,
+      495,
+      62,
+      112,
+      584,
+      63,
+      210,
+      231
+    ],
+    "logo": "/img/logos/tracks/roadamerica-logo.png",
+    "skuGroup": {
+      "596": "Full Course",
+      "597": "Bend",
+      "598": "Short East",
+      "599": "Short West"
+    },
+    "skuSeries": [
+      399,
+      405,
+      432,
+      237,
+      228,
+      444,
+      595,
+      535,
+      591,
+      457,
+      419,
+      447,
+      539,
+      498,
+      541,
+      551,
+      552,
+      592,
+      65,
+      165,
+      133,
+      536,
+      537,
+      624,
+      524,
+      103,
+      496,
+      495,
+      62,
+      112,
+      584,
+      63,
+      210,
+      231,
+      429,
+      562,
+      505,
+      443,
+      620
+    ]
+  },
+  "597": {
+    "id": 597,
+    "name": "Road America",
+    "config": "Bend",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10025,
+    "logo": "/img/logos/tracks/roadamerica-logo.png",
+    "group": 596
+  },
+  "598": {
+    "id": 598,
+    "name": "Road America",
+    "config": "Short East",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10025,
+    "series": [
+      429,
+      562,
+      505
+    ],
+    "logo": "/img/logos/tracks/roadamerica-logo.png",
+    "group": 596
+  },
+  "599": {
+    "id": 599,
+    "name": "Road America",
+    "config": "Short West",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10025,
+    "series": [
+      443,
+      620
+    ],
+    "logo": "/img/logos/tracks/roadamerica-logo.png",
+    "group": 596
+  },
+  "605": {
+    "id": 605,
+    "name": "Circuit des 24 Heures du Mans",
+    "config": "Bugatti Circuit",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10407,
+    "series": [
+      626,
+      634,
+      498,
+      542,
+      551,
+      552,
+      557,
+      493,
+      231
+    ],
+    "logo": "/img/logos/tracks/circuitdes24heuresdumans-logo.png",
+    "group": 268
+  },
+  "606": {
+    "id": 606,
+    "name": "Circuit Paul Ricard",
+    "config": "Grand Prix",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "series": [
+      237,
+      228,
+      596,
+      331,
+      591,
+      457,
+      447,
+      539,
+      634,
+      498,
+      542,
+      431,
+      456,
+      536,
+      537,
+      260,
+      484,
+      491,
+      502,
+      525,
+      572
+    ],
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "skuGroup": {
+      "606": "Grand Prix",
+      "607": "Grand Prix - No Chicane",
+      "608": "Grand Prix - Short",
+      "609": "High Speed",
+      "610": "Moto",
+      "611": "East",
+      "612": "East - Full Chicane",
+      "613": "East - No Chicane",
+      "614": "West",
+      "615": "West Short"
+    },
+    "skuSeries": [
+      237,
+      228,
+      596,
+      331,
+      591,
+      457,
+      447,
+      539,
+      634,
+      498,
+      542,
+      431,
+      456,
+      536,
+      537,
+      260,
+      484,
+      491,
+      502,
+      525,
+      572,
+      432,
+      626,
+      557,
+      493,
+      231,
+      112,
+      584
+    ]
+  },
+  "607": {
+    "id": 607,
+    "name": "Circuit Paul Ricard",
+    "config": "Grand Prix - No Chicane",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "series": [
+      432
+    ],
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "608": {
+    "id": 608,
+    "name": "Circuit Paul Ricard",
+    "config": "Grand Prix - Short",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "series": [
+      626,
+      557,
+      493,
+      231
+    ],
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "609": {
+    "id": 609,
+    "name": "Circuit Paul Ricard",
+    "config": "High Speed",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "610": {
+    "id": 610,
+    "name": "Circuit Paul Ricard",
+    "config": "Moto",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "611": {
+    "id": 611,
+    "name": "Circuit Paul Ricard",
+    "config": "East",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "series": [
+      112,
+      584
+    ],
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "612": {
+    "id": 612,
+    "name": "Circuit Paul Ricard",
+    "config": "East - Full Chicane",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "613": {
+    "id": 613,
+    "name": "Circuit Paul Ricard",
+    "config": "East - No Chicane",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "614": {
+    "id": 614,
+    "name": "Circuit Paul Ricard",
+    "config": "West",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "615": {
+    "id": 615,
+    "name": "Circuit Paul Ricard",
+    "config": "West Short",
+    "categories": [
+      "road"
+    ],
+    "free": false,
+    "price": 15.95,
+    "sku": 10624,
+    "logo": "/img/logos/tracks/paulricard-logo.png",
+    "group": 606
+  },
+  "616": {
+    "id": 616,
+    "name": "Winchester Speedway",
+    "config": "Oval",
+    "categories": [
+      "oval"
+    ],
+    "free": false,
+    "price": 12.95,
+    "sku": 10625,
+    "series": [
+      563,
+      45,
+      441,
+      190,
+      102,
+      417,
+      223,
+      416,
+      164,
+      53,
+      131,
+      47
+    ],
+    "logo": "/img/logos/tracks/winchester-logo.png"
   }
 }
